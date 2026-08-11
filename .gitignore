@@ -7,3 +7,17 @@ db.sqlite3
 node_modules/
 .next/
 /media
+
+# raw source assets (already seeded into backend/media)
+/Images/
+
+# local-only tooling config
+.claude/settings.local.json
+
+# editor/OS cruft
+.DS_Store
+*.tsbuildinfo
+.vercel
+/coverage
+/out
+/build
