@@ -45,6 +45,28 @@ class RegisterSerializer(serializers.ModelSerializer):
         return user
 
 
+class AdminUserSerializer(serializers.ModelSerializer):
+    """Read-only listing for the admin area -- who has signed up. Never
+    exposes password/password2; those stay write_only on RegisterSerializer."""
+
+    class Meta:
+        model = User
+        fields = [
+            "id",
+            "username",
+            "email",
+            "first_name",
+            "last_name",
+            "age",
+            "gender",
+            "contact",
+            "is_active",
+            "is_staff",
+            "is_superuser",
+            "date_joined",
+        ]
+
+
 class LoginSerializer(serializers.Serializer):
     username = serializers.CharField()
     password = serializers.CharField(write_only=True)

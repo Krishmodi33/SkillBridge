@@ -1,0 +1,5969 @@
+[
+  {
+    "model": "coursecontent.lesson",
+    "pk": 1,
+    "fields": {
+      "section": 1,
+      "title": "Environment setup",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 548,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 2,
+    "fields": {
+      "section": 1,
+      "title": "Project structure",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 338,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 3,
+    "fields": {
+      "section": 1,
+      "title": "What DRF adds to Django",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# What DRF adds to Django\n\nWritten notes for this lesson, covering what drf adds to django in the context of Django REST Framework from Scratch.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 4,
+    "fields": {
+      "section": 2,
+      "title": "Designing models",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 988,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 5,
+    "fields": {
+      "section": 2,
+      "title": "Foreign keys",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 1279,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 6,
+    "fields": {
+      "section": 2,
+      "title": "On_delete choices",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 416,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 7,
+    "fields": {
+      "section": 2,
+      "title": "Migrations that don't lose data",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 383,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 8,
+    "fields": {
+      "section": 3,
+      "title": "ModelSerializer",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 1368,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 9,
+    "fields": {
+      "section": 3,
+      "title": "Validation",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 1398,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 10,
+    "fields": {
+      "section": 3,
+      "title": "Nested representations",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Nested representations\n\nWritten notes for this lesson, covering nested representations in the context of Django REST Framework from Scratch.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 11,
+    "fields": {
+      "section": 3,
+      "title": "Read vs write serializers",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 1433,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 12,
+    "fields": {
+      "section": 4,
+      "title": "Generic views",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 1421,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 13,
+    "fields": {
+      "section": 4,
+      "title": "ViewSets",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 341,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 14,
+    "fields": {
+      "section": 4,
+      "title": "Routers",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 335,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 15,
+    "fields": {
+      "section": 4,
+      "title": "Choosing between them",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 512,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 16,
+    "fields": {
+      "section": 5,
+      "title": "JWT setup",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 535,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 17,
+    "fields": {
+      "section": 5,
+      "title": "Custom permission classes",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 1409,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 18,
+    "fields": {
+      "section": 5,
+      "title": "Object-level checks",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 610,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 19,
+    "fields": {
+      "section": 6,
+      "title": "Django-filter",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Django-filter\n\nWritten notes for this lesson, covering django-filter in the context of Django REST Framework from Scratch.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 20,
+    "fields": {
+      "section": 6,
+      "title": "Search backends",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 624,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 21,
+    "fields": {
+      "section": 6,
+      "title": "Why pagination comes first",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 1361,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 22,
+    "fields": {
+      "section": 7,
+      "title": "Select_related",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 1395,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 23,
+    "fields": {
+      "section": 7,
+      "title": "Prefetch_related",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Prefetch_related\n\nWritten notes for this lesson, covering prefetch_related in the context of Django REST Framework from Scratch.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 24,
+    "fields": {
+      "section": 7,
+      "title": "Finding N+1 queries with the debug toolbar",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 1328,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 25,
+    "fields": {
+      "section": 8,
+      "title": "Environment config",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 883,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 26,
+    "fields": {
+      "section": 8,
+      "title": "Static and media files",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 1168,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 27,
+    "fields": {
+      "section": 8,
+      "title": "Going live",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/dMCAHncMFQM",
+      "duration_seconds": 748,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 28,
+    "fields": {
+      "section": 9,
+      "title": "File-based routing",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 739,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 29,
+    "fields": {
+      "section": 9,
+      "title": "Layouts",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Layouts\n\nWritten notes for this lesson, covering layouts in the context of Modern React with Next.js.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 30,
+    "fields": {
+      "section": 9,
+      "title": "Route groups",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 1253,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 31,
+    "fields": {
+      "section": 9,
+      "title": "Dynamic segments",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 1159,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 32,
+    "fields": {
+      "section": 10,
+      "title": "What runs where",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 389,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 33,
+    "fields": {
+      "section": 10,
+      "title": "When to reach for \"use client\"",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# When to reach for \"use client\"\n\nWritten notes for this lesson, covering when to reach for \"use client\" in the context of Modern React with Next.js.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 34,
+    "fields": {
+      "section": 10,
+      "title": "The cost of getting it wrong",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 940,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 35,
+    "fields": {
+      "section": 11,
+      "title": "Fetching in server components",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Fetching in server components\n\nWritten notes for this lesson, covering fetching in server components in the context of Modern React with Next.js.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 36,
+    "fields": {
+      "section": 11,
+      "title": "Caching behaviour",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 320,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 37,
+    "fields": {
+      "section": 11,
+      "title": "Revalidation",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 398,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 38,
+    "fields": {
+      "section": 12,
+      "title": "Server actions",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 1413,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 39,
+    "fields": {
+      "section": 12,
+      "title": "Validation",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 882,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 40,
+    "fields": {
+      "section": 12,
+      "title": "Optimistic updates",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 957,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 41,
+    "fields": {
+      "section": 13,
+      "title": "Cookie-based sessions",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 1427,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 42,
+    "fields": {
+      "section": 13,
+      "title": "Middleware",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 380,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 43,
+    "fields": {
+      "section": 13,
+      "title": "Protecting routes server-side",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 792,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 44,
+    "fields": {
+      "section": 14,
+      "title": "Tailwind setup",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 373,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 45,
+    "fields": {
+      "section": 14,
+      "title": "Image optimisation",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Image optimisation\n\nWritten notes for this lesson, covering image optimisation in the context of Modern React with Next.js.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 46,
+    "fields": {
+      "section": 14,
+      "title": "Measuring what matters",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 1423,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 47,
+    "fields": {
+      "section": 15,
+      "title": "Environment variables",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 1152,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 48,
+    "fields": {
+      "section": 15,
+      "title": "Build output",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 1030,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 49,
+    "fields": {
+      "section": 15,
+      "title": "Shipping to production",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/6jQdZcYY8OY",
+      "duration_seconds": 950,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 50,
+    "fields": {
+      "section": 16,
+      "title": "Primitives",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Primitives\n\nWritten notes for this lesson, covering primitives in the context of JavaScript Foundations.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 51,
+    "fields": {
+      "section": 16,
+      "title": "Coercion",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 584,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 52,
+    "fields": {
+      "section": 16,
+      "title": "Equality",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 1251,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 53,
+    "fields": {
+      "section": 16,
+      "title": "The rules behind the confusing cases",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# The rules behind the confusing cases\n\nWritten notes for this lesson, covering the rules behind the confusing cases in the context of JavaScript Foundations.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 54,
+    "fields": {
+      "section": 17,
+      "title": "Hoisting",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 504,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 55,
+    "fields": {
+      "section": 17,
+      "title": "Block scope",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 1054,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 56,
+    "fields": {
+      "section": 17,
+      "title": "Closures",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 1256,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 57,
+    "fields": {
+      "section": 17,
+      "title": "Why they appear everywhere",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Why they appear everywhere\n\nWritten notes for this lesson, covering why they appear everywhere in the context of JavaScript Foundations.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 58,
+    "fields": {
+      "section": 18,
+      "title": "Call sites",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 1365,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 59,
+    "fields": {
+      "section": 18,
+      "title": "Arrow functions",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 520,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 60,
+    "fields": {
+      "section": 18,
+      "title": "Bind/call/apply",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 1366,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 61,
+    "fields": {
+      "section": 19,
+      "title": "Prototype chain",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 1090,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 62,
+    "fields": {
+      "section": 19,
+      "title": "Classes as syntax over prototypes",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 1019,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 63,
+    "fields": {
+      "section": 19,
+      "title": "Inheritance",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 549,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 64,
+    "fields": {
+      "section": 20,
+      "title": "The event loop",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# The event loop\n\nWritten notes for this lesson, covering the event loop in the context of JavaScript Foundations.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 65,
+    "fields": {
+      "section": 20,
+      "title": "Callbacks",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Callbacks\n\nWritten notes for this lesson, covering callbacks in the context of JavaScript Foundations.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 66,
+    "fields": {
+      "section": 20,
+      "title": "Promises",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 264,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 67,
+    "fields": {
+      "section": 20,
+      "title": "Async/await",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 1446,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 68,
+    "fields": {
+      "section": 21,
+      "title": "Array methods",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 817,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 69,
+    "fields": {
+      "section": 21,
+      "title": "Destructuring",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Destructuring\n\nWritten notes for this lesson, covering destructuring in the context of JavaScript Foundations.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 70,
+    "fields": {
+      "section": 21,
+      "title": "Spread",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 996,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 71,
+    "fields": {
+      "section": 21,
+      "title": "Immutability patterns",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 892,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 72,
+    "fields": {
+      "section": 22,
+      "title": "Reading stack traces",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 1295,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 73,
+    "fields": {
+      "section": 22,
+      "title": "Breakpoints",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 350,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 74,
+    "fields": {
+      "section": 22,
+      "title": "Common error messages decoded",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/D8pqkmZWc9o",
+      "duration_seconds": 1385,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 75,
+    "fields": {
+      "section": 23,
+      "title": "Installing the toolchain",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 1057,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 76,
+    "fields": {
+      "section": 23,
+      "title": "Working in Jupyter",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 1226,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 77,
+    "fields": {
+      "section": 23,
+      "title": "Reproducibility basics",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 367,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 78,
+    "fields": {
+      "section": 24,
+      "title": "CSV",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 667,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 79,
+    "fields": {
+      "section": 24,
+      "title": "Excel",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 465,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 80,
+    "fields": {
+      "section": 24,
+      "title": "JSON",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 347,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 81,
+    "fields": {
+      "section": 24,
+      "title": "Encoding problems",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Encoding problems\n\nWritten notes for this lesson, covering encoding problems in the context of Python for Data Analysis.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 82,
+    "fields": {
+      "section": 24,
+      "title": "Inconsistent headers",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 1338,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 4,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 83,
+    "fields": {
+      "section": 25,
+      "title": "Missing values",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Missing values\n\nWritten notes for this lesson, covering missing values in the context of Python for Data Analysis.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 84,
+    "fields": {
+      "section": 25,
+      "title": "Duplicates",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 292,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 85,
+    "fields": {
+      "section": 25,
+      "title": "Type coercion",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Type coercion\n\nWritten notes for this lesson, covering type coercion in the context of Python for Data Analysis.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 86,
+    "fields": {
+      "section": 25,
+      "title": "Outliers that matter",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 1010,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 87,
+    "fields": {
+      "section": 26,
+      "title": "Filtering",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Filtering\n\nWritten notes for this lesson, covering filtering in the context of Python for Data Analysis.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 88,
+    "fields": {
+      "section": 26,
+      "title": "Grouping",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 951,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 89,
+    "fields": {
+      "section": 26,
+      "title": "Joining",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 1211,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 90,
+    "fields": {
+      "section": 26,
+      "title": "Pivoting",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Pivoting\n\nWritten notes for this lesson, covering pivoting in the context of Python for Data Analysis.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 91,
+    "fields": {
+      "section": 27,
+      "title": "Summary statistics",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 1194,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 92,
+    "fields": {
+      "section": 27,
+      "title": "Distributions",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 878,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 93,
+    "fields": {
+      "section": 27,
+      "title": "Knowing what they hide",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Knowing what they hide\n\nWritten notes for this lesson, covering knowing what they hide in the context of Python for Data Analysis.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 94,
+    "fields": {
+      "section": 28,
+      "title": "Matplotlib fundamentals",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Matplotlib fundamentals\n\nWritten notes for this lesson, covering matplotlib fundamentals in the context of Python for Data Analysis.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 95,
+    "fields": {
+      "section": 28,
+      "title": "Chart selection",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 782,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 96,
+    "fields": {
+      "section": 28,
+      "title": "Labelling for readers",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 570,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 97,
+    "fields": {
+      "section": 29,
+      "title": "End-to-end project from raw file to written conclusion",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 660,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 98,
+    "fields": {
+      "section": 29,
+      "title": "Practice exercise",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/r-uOLxNrNk8",
+      "duration_seconds": 1321,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 99,
+    "fields": {
+      "section": 30,
+      "title": "How these models behave",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 1352,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 100,
+    "fields": {
+      "section": 30,
+      "title": "Tokens",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 1321,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 101,
+    "fields": {
+      "section": 30,
+      "title": "Context limits",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 426,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 102,
+    "fields": {
+      "section": 30,
+      "title": "Cost",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 774,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 103,
+    "fields": {
+      "section": 31,
+      "title": "Structured output",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 582,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 104,
+    "fields": {
+      "section": 31,
+      "title": "System prompts",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 696,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 105,
+    "fields": {
+      "section": 31,
+      "title": "Handling failure modes",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 1269,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 106,
+    "fields": {
+      "section": 32,
+      "title": "Embedding models",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 696,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 107,
+    "fields": {
+      "section": 32,
+      "title": "Similarity",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 639,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 108,
+    "fields": {
+      "section": 32,
+      "title": "Choosing a vector store",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 1060,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 109,
+    "fields": {
+      "section": 33,
+      "title": "Chunking strategies",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 704,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 110,
+    "fields": {
+      "section": 33,
+      "title": "Retrieval quality",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 1249,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 111,
+    "fields": {
+      "section": 33,
+      "title": "Assembling context",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 299,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 112,
+    "fields": {
+      "section": 34,
+      "title": "Building a test set",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 812,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 113,
+    "fields": {
+      "section": 34,
+      "title": "Automated scoring",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 636,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 114,
+    "fields": {
+      "section": 34,
+      "title": "Catching regressions",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 945,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 115,
+    "fields": {
+      "section": 35,
+      "title": "Latency",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 955,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 116,
+    "fields": {
+      "section": 35,
+      "title": "Caching",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 986,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 117,
+    "fields": {
+      "section": 35,
+      "title": "Rate limits",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Rate limits\n\nWritten notes for this lesson, covering rate limits in the context of Building LLM Applications.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 118,
+    "fields": {
+      "section": 35,
+      "title": "Monitoring",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Monitoring\n\nWritten notes for this lesson, covering monitoring in the context of Building LLM Applications.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 119,
+    "fields": {
+      "section": 36,
+      "title": "Complete document Q&A application",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 931,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 120,
+    "fields": {
+      "section": 36,
+      "title": "Start to finish",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/sVcwVQRHIc8",
+      "duration_seconds": 1489,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 121,
+    "fields": {
+      "section": 37,
+      "title": "Account setup",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 1221,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 122,
+    "fields": {
+      "section": 37,
+      "title": "Regions",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 944,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 123,
+    "fields": {
+      "section": 37,
+      "title": "The console",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 413,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 124,
+    "fields": {
+      "section": 37,
+      "title": "The CLI",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 485,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 125,
+    "fields": {
+      "section": 38,
+      "title": "Users",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 648,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 126,
+    "fields": {
+      "section": 38,
+      "title": "Roles",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 605,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 127,
+    "fields": {
+      "section": 38,
+      "title": "Policies",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 920,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 128,
+    "fields": {
+      "section": 38,
+      "title": "Least privilege in practice",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Least privilege in practice\n\nWritten notes for this lesson, covering least privilege in practice in the context of AWS for Developers.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 129,
+    "fields": {
+      "section": 39,
+      "title": "EC2",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 1050,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 130,
+    "fields": {
+      "section": 39,
+      "title": "Containers",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 413,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 131,
+    "fields": {
+      "section": 39,
+      "title": "When serverless is the right call",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 588,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 132,
+    "fields": {
+      "section": 40,
+      "title": "S3",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 296,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 133,
+    "fields": {
+      "section": 40,
+      "title": "RDS",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# RDS\n\nWritten notes for this lesson, covering rds in the context of AWS for Developers.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 134,
+    "fields": {
+      "section": 40,
+      "title": "Choosing between managed and self-hosted",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 539,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 135,
+    "fields": {
+      "section": 41,
+      "title": "VPCs",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 1460,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 136,
+    "fields": {
+      "section": 41,
+      "title": "Security groups",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 957,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 137,
+    "fields": {
+      "section": 41,
+      "title": "Load balancing",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Load balancing\n\nWritten notes for this lesson, covering load balancing in the context of AWS for Developers.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 138,
+    "fields": {
+      "section": 42,
+      "title": "End-to-end deployment of a real application",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 283,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 139,
+    "fields": {
+      "section": 42,
+      "title": "Practice exercise",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Practice exercise\n\nWritten notes for this lesson, covering practice exercise in the context of AWS for Developers.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 140,
+    "fields": {
+      "section": 43,
+      "title": "CloudWatch",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 450,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 141,
+    "fields": {
+      "section": 43,
+      "title": "Alerting",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 525,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 142,
+    "fields": {
+      "section": 43,
+      "title": "Controlling the bill",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/ewNuSlRdZfw",
+      "duration_seconds": 638,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 143,
+    "fields": {
+      "section": 44,
+      "title": "Running a deliberately vulnerable application locally",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 672,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 144,
+    "fields": {
+      "section": 44,
+      "title": "Practice exercise",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Practice exercise\n\nWritten notes for this lesson, covering practice exercise in the context of Web Application Security.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 145,
+    "fields": {
+      "section": 45,
+      "title": "SQL injection",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 1266,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 146,
+    "fields": {
+      "section": 45,
+      "title": "Command injection",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 1441,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 147,
+    "fields": {
+      "section": 45,
+      "title": "Parameterisation",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 1354,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 148,
+    "fields": {
+      "section": 46,
+      "title": "Session handling",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 508,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 149,
+    "fields": {
+      "section": 46,
+      "title": "Password storage",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Password storage\n\nWritten notes for this lesson, covering password storage in the context of Web Application Security.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 150,
+    "fields": {
+      "section": 46,
+      "title": "Brute force",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 1178,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 151,
+    "fields": {
+      "section": 46,
+      "title": "Token mistakes",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 1298,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 152,
+    "fields": {
+      "section": 47,
+      "title": "IDOR",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 1267,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 153,
+    "fields": {
+      "section": 47,
+      "title": "Privilege escalation",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Privilege escalation\n\nWritten notes for this lesson, covering privilege escalation in the context of Web Application Security.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 154,
+    "fields": {
+      "section": 47,
+      "title": "Reviewing code for these specifically",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Reviewing code for these specifically\n\nWritten notes for this lesson, covering reviewing code for these specifically in the context of Web Application Security.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 155,
+    "fields": {
+      "section": 48,
+      "title": "XSS variants",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 1141,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 156,
+    "fields": {
+      "section": 48,
+      "title": "CSRF",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 1486,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 157,
+    "fields": {
+      "section": 48,
+      "title": "The headers that prevent them",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# The headers that prevent them\n\nWritten notes for this lesson, covering the headers that prevent them in the context of Web Application Security.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 158,
+    "fields": {
+      "section": 49,
+      "title": "Hashing vs encryption",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 592,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 159,
+    "fields": {
+      "section": 49,
+      "title": "Key handling",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Key handling\n\nWritten notes for this lesson, covering key handling in the context of Web Application Security.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 160,
+    "fields": {
+      "section": 49,
+      "title": "TLS misconfiguration",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 486,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 161,
+    "fields": {
+      "section": 50,
+      "title": "Prioritising findings",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 907,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 162,
+    "fields": {
+      "section": 50,
+      "title": "Writing a report",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 1326,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 163,
+    "fields": {
+      "section": 50,
+      "title": "Remediation",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/TDfwmBwgA1M",
+      "duration_seconds": 457,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 164,
+    "fields": {
+      "section": 51,
+      "title": "Installing a database",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 356,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 165,
+    "fields": {
+      "section": 51,
+      "title": "Loading a sample schema",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 807,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 166,
+    "fields": {
+      "section": 51,
+      "title": "SELECT basics",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# SELECT basics\n\nWritten notes for this lesson, covering select basics in the context of SQL for Real Projects.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 167,
+    "fields": {
+      "section": 52,
+      "title": "WHERE",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# WHERE\n\nWritten notes for this lesson, covering where in the context of SQL for Real Projects.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 168,
+    "fields": {
+      "section": 52,
+      "title": "Operators",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 297,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 169,
+    "fields": {
+      "section": 52,
+      "title": "NULL handling",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 369,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 170,
+    "fields": {
+      "section": 52,
+      "title": "ORDER BY",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 1494,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 171,
+    "fields": {
+      "section": 53,
+      "title": "Inner",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 1481,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 172,
+    "fields": {
+      "section": 53,
+      "title": "Left",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 807,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 173,
+    "fields": {
+      "section": 53,
+      "title": "Self joins",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 1332,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 174,
+    "fields": {
+      "section": 53,
+      "title": "Reasoning about what each returns",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 1279,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 175,
+    "fields": {
+      "section": 54,
+      "title": "GROUP BY",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 1311,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 176,
+    "fields": {
+      "section": 54,
+      "title": "HAVING",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 771,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 177,
+    "fields": {
+      "section": 54,
+      "title": "Window functions",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 654,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 178,
+    "fields": {
+      "section": 55,
+      "title": "Normalisation",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 520,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 179,
+    "fields": {
+      "section": 55,
+      "title": "Keys",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 1043,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 180,
+    "fields": {
+      "section": 55,
+      "title": "Constraints",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 388,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 181,
+    "fields": {
+      "section": 55,
+      "title": "When to denormalise",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 1117,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 182,
+    "fields": {
+      "section": 56,
+      "title": "How indexes work",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# How indexes work\n\nWritten notes for this lesson, covering how indexes work in the context of SQL for Real Projects.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 183,
+    "fields": {
+      "section": 56,
+      "title": "Reading EXPLAIN",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 490,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 184,
+    "fields": {
+      "section": 56,
+      "title": "Fixing slow queries",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 556,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 185,
+    "fields": {
+      "section": 57,
+      "title": "A set of real analytical questions against a real schema",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/HXV3zeQKqGY",
+      "duration_seconds": 989,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 186,
+    "fields": {
+      "section": 57,
+      "title": "Practice exercise",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Practice exercise\n\nWritten notes for this lesson, covering practice exercise in the context of SQL for Real Projects.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 187,
+    "fields": {
+      "section": 58,
+      "title": "Language essentials",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 1197,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 188,
+    "fields": {
+      "section": 58,
+      "title": "Tooling",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 432,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 189,
+    "fields": {
+      "section": 58,
+      "title": "Your first running app",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 1237,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 190,
+    "fields": {
+      "section": 59,
+      "title": "The widget tree",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 698,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 191,
+    "fields": {
+      "section": 59,
+      "title": "Composition",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 1123,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 192,
+    "fields": {
+      "section": 59,
+      "title": "Responsive layouts",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 1067,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 193,
+    "fields": {
+      "section": 60,
+      "title": "Routes",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 640,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 194,
+    "fields": {
+      "section": 60,
+      "title": "Arguments",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 428,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 195,
+    "fields": {
+      "section": 60,
+      "title": "Nested navigation",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 279,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 196,
+    "fields": {
+      "section": 61,
+      "title": "SetState and its limits",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 1179,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 197,
+    "fields": {
+      "section": 61,
+      "title": "Then a proper state solution",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 277,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 198,
+    "fields": {
+      "section": 62,
+      "title": "HTTP",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 1299,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 199,
+    "fields": {
+      "section": 62,
+      "title": "JSON parsing",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 1289,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 200,
+    "fields": {
+      "section": 62,
+      "title": "Error and loading states",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 471,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 201,
+    "fields": {
+      "section": 63,
+      "title": "Persistence",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 708,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 202,
+    "fields": {
+      "section": 63,
+      "title": "Caching",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 454,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 203,
+    "fields": {
+      "section": 63,
+      "title": "Offline behaviour",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Offline behaviour\n\nWritten notes for this lesson, covering offline behaviour in the context of Flutter End to End.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 204,
+    "fields": {
+      "section": 64,
+      "title": "Signing",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 611,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 205,
+    "fields": {
+      "section": 64,
+      "title": "Building",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 505,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 206,
+    "fields": {
+      "section": 64,
+      "title": "Store listings",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 769,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 207,
+    "fields": {
+      "section": 64,
+      "title": "Handling rejection",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/3kaGC_DrUnw",
+      "duration_seconds": 1338,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 208,
+    "fields": {
+      "section": 65,
+      "title": "Visual hierarchy",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 1408,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 209,
+    "fields": {
+      "section": 65,
+      "title": "Scanning patterns",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 909,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 210,
+    "fields": {
+      "section": 65,
+      "title": "Attention",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Attention\n\nWritten notes for this lesson, covering attention in the context of UI Design Fundamentals.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 211,
+    "fields": {
+      "section": 66,
+      "title": "Choosing typefaces",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Choosing typefaces\n\nWritten notes for this lesson, covering choosing typefaces in the context of UI Design Fundamentals.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 212,
+    "fields": {
+      "section": 66,
+      "title": "Building a scale",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 1111,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 213,
+    "fields": {
+      "section": 66,
+      "title": "Line length and spacing",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 790,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 214,
+    "fields": {
+      "section": 67,
+      "title": "Grids",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 421,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 215,
+    "fields": {
+      "section": 67,
+      "title": "Alignment",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 411,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 216,
+    "fields": {
+      "section": 67,
+      "title": "A consistent spacing system",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 695,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 217,
+    "fields": {
+      "section": 68,
+      "title": "Palettes",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Palettes\n\nWritten notes for this lesson, covering palettes in the context of UI Design Fundamentals.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 218,
+    "fields": {
+      "section": 68,
+      "title": "Contrast requirements",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 1169,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 219,
+    "fields": {
+      "section": 68,
+      "title": "Using colour to mean something",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Using colour to mean something\n\nWritten notes for this lesson, covering using colour to mean something in the context of UI Design Fundamentals.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 220,
+    "fields": {
+      "section": 69,
+      "title": "Buttons",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 1095,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 221,
+    "fields": {
+      "section": 69,
+      "title": "Forms",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 788,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 222,
+    "fields": {
+      "section": 69,
+      "title": "Tables",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 328,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 223,
+    "fields": {
+      "section": 69,
+      "title": "States people forget",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 728,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 224,
+    "fields": {
+      "section": 70,
+      "title": "Auto layout",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 570,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 225,
+    "fields": {
+      "section": 70,
+      "title": "Components",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 610,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 226,
+    "fields": {
+      "section": 70,
+      "title": "Variants",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 878,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 227,
+    "fields": {
+      "section": 70,
+      "title": "Handoff",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 1327,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 228,
+    "fields": {
+      "section": 71,
+      "title": "Redesigning a real interface and defending the changes",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 833,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 229,
+    "fields": {
+      "section": 71,
+      "title": "Practice exercise",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1SNZRCVNizg",
+      "duration_seconds": 604,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 230,
+    "fields": {
+      "section": 72,
+      "title": "Reading a brief",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 277,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 231,
+    "fields": {
+      "section": 72,
+      "title": "Asking better questions",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 315,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 232,
+    "fields": {
+      "section": 72,
+      "title": "Research",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Research\n\nWritten notes for this lesson, covering research in the context of Brand Identity Design.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 233,
+    "fields": {
+      "section": 73,
+      "title": "Divergent exploration",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 1368,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 234,
+    "fields": {
+      "section": 73,
+      "title": "Sketching",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 1293,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 235,
+    "fields": {
+      "section": 73,
+      "title": "Narrowing down",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 1155,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 236,
+    "fields": {
+      "section": 74,
+      "title": "Construction",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Construction\n\nWritten notes for this lesson, covering construction in the context of Brand Identity Design.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 237,
+    "fields": {
+      "section": 74,
+      "title": "Geometry",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 1125,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 238,
+    "fields": {
+      "section": 74,
+      "title": "Testing at every size",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 1358,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 239,
+    "fields": {
+      "section": 75,
+      "title": "Building a system around the mark",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 1045,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 240,
+    "fields": {
+      "section": 75,
+      "title": "Practice exercise",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 870,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 241,
+    "fields": {
+      "section": 76,
+      "title": "Stationery",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 710,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 242,
+    "fields": {
+      "section": 76,
+      "title": "Packaging",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 526,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 243,
+    "fields": {
+      "section": 76,
+      "title": "Digital",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 951,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 244,
+    "fields": {
+      "section": 76,
+      "title": "Signage",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 505,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 245,
+    "fields": {
+      "section": 77,
+      "title": "Documenting the system so others can apply it",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Documenting the system so others can apply it\n\nWritten notes for this lesson, covering documenting the system so others can apply it in the context of Brand Identity Design.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 246,
+    "fields": {
+      "section": 77,
+      "title": "Practice exercise",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 763,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 247,
+    "fields": {
+      "section": 78,
+      "title": "Presenting work and handling revisions",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/tvYDYtQhreo",
+      "duration_seconds": 353,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 248,
+    "fields": {
+      "section": 78,
+      "title": "Practice exercise",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Practice exercise\n\nWritten notes for this lesson, covering practice exercise in the context of Brand Identity Design.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 249,
+    "fields": {
+      "section": 79,
+      "title": "Crawling",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 1276,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 250,
+    "fields": {
+      "section": 79,
+      "title": "Indexing",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 817,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 251,
+    "fields": {
+      "section": 79,
+      "title": "Ranking",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 840,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 252,
+    "fields": {
+      "section": 79,
+      "title": "What you can influence",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# What you can influence\n\nWritten notes for this lesson, covering what you can influence in the context of SEO That Actually Works.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 253,
+    "fields": {
+      "section": 80,
+      "title": "Site structure",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 790,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 254,
+    "fields": {
+      "section": 80,
+      "title": "Speed",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 779,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 255,
+    "fields": {
+      "section": 80,
+      "title": "Mobile",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 913,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 256,
+    "fields": {
+      "section": 80,
+      "title": "Structured data",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 1360,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 257,
+    "fields": {
+      "section": 81,
+      "title": "Search intent",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 310,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 258,
+    "fields": {
+      "section": 81,
+      "title": "Opportunity",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 873,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 259,
+    "fields": {
+      "section": 81,
+      "title": "Tools worth paying for",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 614,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 260,
+    "fields": {
+      "section": 82,
+      "title": "Titles",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Titles\n\nWritten notes for this lesson, covering titles in the context of SEO That Actually Works.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 261,
+    "fields": {
+      "section": 82,
+      "title": "Headings",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 1212,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 262,
+    "fields": {
+      "section": 82,
+      "title": "Internal linking",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 651,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 263,
+    "fields": {
+      "section": 82,
+      "title": "Content structure",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 250,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 264,
+    "fields": {
+      "section": 83,
+      "title": "Writing pages that rank and still read well",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Writing pages that rank and still read well\n\nWritten notes for this lesson, covering writing pages that rank and still read well in the context of SEO That Actually Works.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 265,
+    "fields": {
+      "section": 83,
+      "title": "Practice exercise",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 534,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 266,
+    "fields": {
+      "section": 84,
+      "title": "Earning links",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 325,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 267,
+    "fields": {
+      "section": 84,
+      "title": "Outreach",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 853,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 268,
+    "fields": {
+      "section": 84,
+      "title": "What to avoid",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 716,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 269,
+    "fields": {
+      "section": 85,
+      "title": "Search Console",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Search Console\n\nWritten notes for this lesson, covering search console in the context of SEO That Actually Works.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 270,
+    "fields": {
+      "section": 85,
+      "title": "Analytics setup",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 557,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 271,
+    "fields": {
+      "section": 85,
+      "title": "Reporting honestly",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/7DRO4rEIHDk",
+      "duration_seconds": 1461,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 272,
+    "fields": {
+      "section": 86,
+      "title": "Why management is a different job",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/LhtnEdycHlE",
+      "duration_seconds": 907,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 273,
+    "fields": {
+      "section": 86,
+      "title": "Not a promotion",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/LhtnEdycHlE",
+      "duration_seconds": 1252,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 274,
+    "fields": {
+      "section": 87,
+      "title": "Structure",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Structure\n\nWritten notes for this lesson, covering structure in the context of Engineering Leadership.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 275,
+    "fields": {
+      "section": 87,
+      "title": "Questions",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/LhtnEdycHlE",
+      "duration_seconds": 536,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 276,
+    "fields": {
+      "section": 87,
+      "title": "Making the time worthwhile",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Making the time worthwhile\n\nWritten notes for this lesson, covering making the time worthwhile in the context of Engineering Leadership.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 277,
+    "fields": {
+      "section": 88,
+      "title": "Giving difficult feedback early and clearly",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/LhtnEdycHlE",
+      "duration_seconds": 1290,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 278,
+    "fields": {
+      "section": 88,
+      "title": "Practice exercise",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/LhtnEdycHlE",
+      "duration_seconds": 1275,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 279,
+    "fields": {
+      "section": 89,
+      "title": "Planning",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Planning\n\nWritten notes for this lesson, covering planning in the context of Engineering Leadership.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 280,
+    "fields": {
+      "section": 89,
+      "title": "Reviews",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/LhtnEdycHlE",
+      "duration_seconds": 1272,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 281,
+    "fields": {
+      "section": 89,
+      "title": "Rituals that are not theatre",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/LhtnEdycHlE",
+      "duration_seconds": 272,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 282,
+    "fields": {
+      "section": 90,
+      "title": "Job descriptions",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/LhtnEdycHlE",
+      "duration_seconds": 1436,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 283,
+    "fields": {
+      "section": 90,
+      "title": "Interviewing",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/LhtnEdycHlE",
+      "duration_seconds": 710,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 284,
+    "fields": {
+      "section": 90,
+      "title": "Onboarding",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Onboarding\n\nWritten notes for this lesson, covering onboarding in the context of Engineering Leadership.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 285,
+    "fields": {
+      "section": 91,
+      "title": "Staying credible while writing less code",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Staying credible while writing less code\n\nWritten notes for this lesson, covering staying credible while writing less code in the context of Engineering Leadership.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 286,
+    "fields": {
+      "section": 91,
+      "title": "Practice exercise",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/LhtnEdycHlE",
+      "duration_seconds": 454,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 287,
+    "fields": {
+      "section": 92,
+      "title": "Communicating with your own manager and stakeholders",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/LhtnEdycHlE",
+      "duration_seconds": 1164,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 288,
+    "fields": {
+      "section": 92,
+      "title": "Practice exercise",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/LhtnEdycHlE",
+      "duration_seconds": 278,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 289,
+    "fields": {
+      "section": 93,
+      "title": "Structure",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 740,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 290,
+    "fields": {
+      "section": 93,
+      "title": "Formatting conventions",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 246,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 291,
+    "fields": {
+      "section": 93,
+      "title": "Avoiding hardcoded values",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 383,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 292,
+    "fields": {
+      "section": 94,
+      "title": "Income statement",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 1270,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 293,
+    "fields": {
+      "section": 94,
+      "title": "Balance sheet",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 428,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 294,
+    "fields": {
+      "section": 94,
+      "title": "Cash flow",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 375,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 295,
+    "fields": {
+      "section": 94,
+      "title": "How they connect",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 1210,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 296,
+    "fields": {
+      "section": 95,
+      "title": "Driver-based forecasting rather than growth-rate guesses",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 392,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 297,
+    "fields": {
+      "section": 95,
+      "title": "Practice exercise",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 720,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 298,
+    "fields": {
+      "section": 96,
+      "title": "Fixed vs variable",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 660,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 299,
+    "fields": {
+      "section": 96,
+      "title": "Hiring plans",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 1182,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 300,
+    "fields": {
+      "section": 96,
+      "title": "Operating leverage",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 1023,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 301,
+    "fields": {
+      "section": 97,
+      "title": "Building a three-statement model that balances",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Building a three-statement model that balances\n\nWritten notes for this lesson, covering building a three-statement model that balances in the context of Financial Modelling Basics.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 302,
+    "fields": {
+      "section": 97,
+      "title": "Practice exercise",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 828,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 303,
+    "fields": {
+      "section": 98,
+      "title": "Best",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 646,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 304,
+    "fields": {
+      "section": 98,
+      "title": "Base",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Base\n\nWritten notes for this lesson, covering base in the context of Financial Modelling Basics.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 305,
+    "fields": {
+      "section": 98,
+      "title": "Worst cases and testing assumptions",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Worst cases and testing assumptions\n\nWritten notes for this lesson, covering worst cases and testing assumptions in the context of Financial Modelling Basics.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 306,
+    "fields": {
+      "section": 99,
+      "title": "Summary outputs",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 863,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 307,
+    "fields": {
+      "section": 99,
+      "title": "Charts",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/1KvrQOQPCDI",
+      "duration_seconds": 513,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 308,
+    "fields": {
+      "section": 99,
+      "title": "Defending your numbers",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Defending your numbers\n\nWritten notes for this lesson, covering defending your numbers in the context of Financial Modelling Basics.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 309,
+    "fields": {
+      "section": 100,
+      "title": "Manual mode",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Manual mode\n\nWritten notes for this lesson, covering manual mode in the context of Photography Fundamentals.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 310,
+    "fields": {
+      "section": 100,
+      "title": "The exposure triangle",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 443,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 311,
+    "fields": {
+      "section": 100,
+      "title": "Metering",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 1242,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 312,
+    "fields": {
+      "section": 101,
+      "title": "Reading available light",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 1297,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 313,
+    "fields": {
+      "section": 101,
+      "title": "Direction",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 1194,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 314,
+    "fields": {
+      "section": 101,
+      "title": "Quality",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 482,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 315,
+    "fields": {
+      "section": 101,
+      "title": "Modifying it cheaply",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 1364,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 316,
+    "fields": {
+      "section": 102,
+      "title": "Framing",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 415,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 317,
+    "fields": {
+      "section": 102,
+      "title": "Balance",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 275,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 318,
+    "fields": {
+      "section": 102,
+      "title": "Depth",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 396,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 319,
+    "fields": {
+      "section": 102,
+      "title": "Breaking the rules deliberately",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 1160,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 320,
+    "fields": {
+      "section": 103,
+      "title": "Focal length",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 1032,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 321,
+    "fields": {
+      "section": 103,
+      "title": "Depth of field",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 671,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 322,
+    "fields": {
+      "section": 103,
+      "title": "Focusing techniques",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Focusing techniques\n\nWritten notes for this lesson, covering focusing techniques in the context of Photography Fundamentals.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 323,
+    "fields": {
+      "section": 104,
+      "title": "Portraits",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Portraits\n\nWritten notes for this lesson, covering portraits in the context of Photography Fundamentals.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 324,
+    "fields": {
+      "section": 104,
+      "title": "Low light",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 776,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 325,
+    "fields": {
+      "section": 104,
+      "title": "Movement",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 511,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 326,
+    "fields": {
+      "section": 104,
+      "title": "Difficult conditions",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 1281,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 3,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 327,
+    "fields": {
+      "section": 105,
+      "title": "RAW workflow",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 470,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 328,
+    "fields": {
+      "section": 105,
+      "title": "Corrections",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 713,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 329,
+    "fields": {
+      "section": 105,
+      "title": "Developing a consistent look",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 1235,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 330,
+    "fields": {
+      "section": 106,
+      "title": "Selecting",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 565,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 331,
+    "fields": {
+      "section": 106,
+      "title": "Sequencing",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Sequencing\n\nWritten notes for this lesson, covering sequencing in the context of Photography Fundamentals.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 332,
+    "fields": {
+      "section": 106,
+      "title": "Presenting a set",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/k7pWkoEHYcc",
+      "duration_seconds": 1163,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 333,
+    "fields": {
+      "section": 107,
+      "title": "Reading a job description",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 528,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 334,
+    "fields": {
+      "section": 107,
+      "title": "Targeting roles",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 1010,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": true,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 335,
+    "fields": {
+      "section": 107,
+      "title": "CV structure",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 918,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 336,
+    "fields": {
+      "section": 108,
+      "title": "Researching a company properly",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Researching a company properly\n\nWritten notes for this lesson, covering researching a company properly in the context of Interviewing and Negotiation.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 337,
+    "fields": {
+      "section": 108,
+      "title": "Preparing your examples",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 1055,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 338,
+    "fields": {
+      "section": 109,
+      "title": "Structuring answers",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Structuring answers\n\nWritten notes for this lesson, covering structuring answers in the context of Interviewing and Negotiation.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 339,
+    "fields": {
+      "section": 109,
+      "title": "Staying concrete",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 264,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 340,
+    "fields": {
+      "section": 109,
+      "title": "Avoiding rambling",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 833,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 341,
+    "fields": {
+      "section": 110,
+      "title": "Questions you cannot answer",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 373,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 342,
+    "fields": {
+      "section": 110,
+      "title": "Gaps",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 1446,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 343,
+    "fields": {
+      "section": 110,
+      "title": "Being turned down",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Being turned down\n\nWritten notes for this lesson, covering being turned down in the context of Interviewing and Negotiation.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 344,
+    "fields": {
+      "section": 111,
+      "title": "Thinking aloud",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 803,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 345,
+    "fields": {
+      "section": 111,
+      "title": "Asking clarifying questions",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 814,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 346,
+    "fields": {
+      "section": 111,
+      "title": "Handling being stuck",
+      "content_type": "ARTICLE",
+      "video_url": "",
+      "duration_seconds": 0,
+      "article_content": "# Handling being stuck\n\nWritten notes for this lesson, covering handling being stuck in the context of Interviewing and Negotiation.\n\nWork through the example before moving on \u2014 the next lesson assumes you have it running.",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 347,
+    "fields": {
+      "section": 112,
+      "title": "What to say when asked for a number first",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 824,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 348,
+    "fields": {
+      "section": 112,
+      "title": "Practice exercise",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 544,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 349,
+    "fields": {
+      "section": 113,
+      "title": "Anchoring",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 784,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 0,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 350,
+    "fields": {
+      "section": 113,
+      "title": "Trade-offs",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 886,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 1,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  },
+  {
+    "model": "coursecontent.lesson",
+    "pk": 351,
+    "fields": {
+      "section": 113,
+      "title": "Closing without damage",
+      "content_type": "VIDEO",
+      "video_url": "https://www.youtube.com/embed/kBIN2h16Rc4",
+      "duration_seconds": 1004,
+      "article_content": "",
+      "attachment": null,
+      "is_preview": false,
+      "order": 2,
+      "created_at": "2026-08-11T12:39:45Z",
+      "updated_at": "2026-08-11T12:39:45Z"
+    }
+  }
+]

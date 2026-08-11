@@ -4,9 +4,11 @@ from .views import (
     ForgotPasswordView,
     LoginView,
     LogoutView,
+    MeView,
     RegisterView,
     ResetPasswordView,
     TokenRefreshView,
+    UserListView,
 )
 
 urlpatterns = [
@@ -16,4 +18,6 @@ urlpatterns = [
     path("logout/", LogoutView.as_view(), name="logout"),
     path("forgot-password/", ForgotPasswordView.as_view(), name="forgot-password"),
     path("reset-password/", ResetPasswordView.as_view(), name="reset-password"),
+    path("me/", MeView.as_view(), name="me"),
+    path("users/", UserListView.as_view(), name="user-list"),
 ]

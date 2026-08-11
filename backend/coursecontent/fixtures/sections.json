@@ -1,0 +1,1358 @@
+[
+  {
+    "model": "coursecontent.section",
+    "pk": 1,
+    "fields": {
+      "course": 1,
+      "title": "Getting Started",
+      "description": "Environment setup, project structure, and what DRF adds to Django",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 2,
+    "fields": {
+      "course": 1,
+      "title": "Models and Relationships",
+      "description": "Designing models, foreign keys, on_delete choices, migrations that don't lose data",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 3,
+    "fields": {
+      "course": 1,
+      "title": "Serializers",
+      "description": "ModelSerializer, validation, nested representations, read vs write serializers",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 4,
+    "fields": {
+      "course": 1,
+      "title": "Views and Routing",
+      "description": "Generic views, ViewSets, routers, and choosing between them",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 5,
+    "fields": {
+      "course": 1,
+      "title": "Authentication and Permissions",
+      "description": "JWT setup, custom permission classes, object-level checks",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 6,
+    "fields": {
+      "course": 1,
+      "title": "Filtering, Search, Pagination",
+      "description": "django-filter, search backends, and why pagination comes first",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 7,
+    "fields": {
+      "course": 1,
+      "title": "Performance",
+      "description": "select_related, prefetch_related, finding N+1 queries with the debug toolbar",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 8,
+    "fields": {
+      "course": 1,
+      "title": "Deployment",
+      "description": "Environment config, static and media files, going live",
+      "order": 7,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 9,
+    "fields": {
+      "course": 2,
+      "title": "The App Router",
+      "description": "File-based routing, layouts, route groups, and dynamic segments",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 10,
+    "fields": {
+      "course": 2,
+      "title": "Server and Client Components",
+      "description": "What runs where, when to reach for \"use client\", and the cost of getting it wrong",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 11,
+    "fields": {
+      "course": 2,
+      "title": "Data Fetching",
+      "description": "Fetching in server components, caching behaviour, revalidation",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 12,
+    "fields": {
+      "course": 2,
+      "title": "Forms and Mutations",
+      "description": "Server actions, validation, optimistic updates",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 13,
+    "fields": {
+      "course": 2,
+      "title": "Authentication",
+      "description": "Cookie-based sessions, middleware, protecting routes server-side",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 14,
+    "fields": {
+      "course": 2,
+      "title": "Styling and Performance",
+      "description": "Tailwind setup, image optimisation, measuring what matters",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 15,
+    "fields": {
+      "course": 2,
+      "title": "Deployment",
+      "description": "Environment variables, build output, shipping to production",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 16,
+    "fields": {
+      "course": 3,
+      "title": "Values and Types",
+      "description": "Primitives, coercion, equality, and the rules behind the confusing cases",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 17,
+    "fields": {
+      "course": 3,
+      "title": "Scope and Closures",
+      "description": "Hoisting, block scope, closures, and why they appear everywhere",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 18,
+    "fields": {
+      "course": 3,
+      "title": "Functions and this",
+      "description": "Call sites, arrow functions, bind/call/apply",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 19,
+    "fields": {
+      "course": 3,
+      "title": "Objects and Prototypes",
+      "description": "Prototype chain, classes as syntax over prototypes, inheritance",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 20,
+    "fields": {
+      "course": 3,
+      "title": "Asynchronous JavaScript",
+      "description": "The event loop, callbacks, promises, async/await",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 21,
+    "fields": {
+      "course": 3,
+      "title": "Working with Data",
+      "description": "Array methods, destructuring, spread, immutability patterns",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 22,
+    "fields": {
+      "course": 3,
+      "title": "Debugging",
+      "description": "Reading stack traces, breakpoints, common error messages decoded",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 23,
+    "fields": {
+      "course": 4,
+      "title": "Setup and Notebooks",
+      "description": "Installing the toolchain, working in Jupyter, reproducibility basics",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 24,
+    "fields": {
+      "course": 4,
+      "title": "Loading Messy Data",
+      "description": "CSV, Excel, JSON, encoding problems, and inconsistent headers",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 25,
+    "fields": {
+      "course": 4,
+      "title": "Cleaning",
+      "description": "Missing values, duplicates, type coercion, and outliers that matter",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 26,
+    "fields": {
+      "course": 4,
+      "title": "Reshaping with pandas",
+      "description": "Filtering, grouping, joining, pivoting",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 27,
+    "fields": {
+      "course": 4,
+      "title": "Describing Data",
+      "description": "Summary statistics, distributions, and knowing what they hide",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 28,
+    "fields": {
+      "course": 4,
+      "title": "Visualisation",
+      "description": "matplotlib fundamentals, chart selection, labelling for readers",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 29,
+    "fields": {
+      "course": 4,
+      "title": "A Full Analysis",
+      "description": "End-to-end project from raw file to written conclusion",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 30,
+    "fields": {
+      "course": 5,
+      "title": "Foundations",
+      "description": "How these models behave, tokens, context limits, and cost",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 31,
+    "fields": {
+      "course": 5,
+      "title": "Prompting in Production",
+      "description": "Structured output, system prompts, handling failure modes",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 32,
+    "fields": {
+      "course": 5,
+      "title": "Embeddings and Vector Search",
+      "description": "Embedding models, similarity, choosing a vector store",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 33,
+    "fields": {
+      "course": 5,
+      "title": "Retrieval-Augmented Generation",
+      "description": "Chunking strategies, retrieval quality, assembling context",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 34,
+    "fields": {
+      "course": 5,
+      "title": "Evaluation",
+      "description": "Building a test set, automated scoring, catching regressions",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 35,
+    "fields": {
+      "course": 5,
+      "title": "Production Concerns",
+      "description": "Latency, caching, rate limits, and monitoring",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 36,
+    "fields": {
+      "course": 5,
+      "title": "Building the Full System",
+      "description": "Complete document Q&A application, start to finish",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 37,
+    "fields": {
+      "course": 6,
+      "title": "Getting Oriented",
+      "description": "Account setup, regions, the console, and the CLI",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 38,
+    "fields": {
+      "course": 6,
+      "title": "IAM",
+      "description": "Users, roles, policies, and least privilege in practice",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 39,
+    "fields": {
+      "course": 6,
+      "title": "Compute",
+      "description": "EC2, containers, and when serverless is the right call",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 40,
+    "fields": {
+      "course": 6,
+      "title": "Storage and Databases",
+      "description": "S3, RDS, and choosing between managed and self-hosted",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 41,
+    "fields": {
+      "course": 6,
+      "title": "Networking",
+      "description": "VPCs, security groups, and load balancing",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 42,
+    "fields": {
+      "course": 6,
+      "title": "Deploying an Application",
+      "description": "End-to-end deployment of a real application",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 43,
+    "fields": {
+      "course": 6,
+      "title": "Monitoring and Cost",
+      "description": "CloudWatch, alerting, and controlling the bill",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 44,
+    "fields": {
+      "course": 7,
+      "title": "Setting Up the Lab",
+      "description": "Running a deliberately vulnerable application locally",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 45,
+    "fields": {
+      "course": 7,
+      "title": "Injection",
+      "description": "SQL injection, command injection, and parameterisation",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 46,
+    "fields": {
+      "course": 7,
+      "title": "Authentication Failures",
+      "description": "Session handling, password storage, brute force, token mistakes",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 47,
+    "fields": {
+      "course": 7,
+      "title": "Access Control",
+      "description": "IDOR, privilege escalation, and reviewing code for these specifically",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 48,
+    "fields": {
+      "course": 7,
+      "title": "Client-Side Attacks",
+      "description": "XSS variants, CSRF, and the headers that prevent them",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 49,
+    "fields": {
+      "course": 7,
+      "title": "Cryptography Mistakes",
+      "description": "Hashing vs encryption, key handling, TLS misconfiguration",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 50,
+    "fields": {
+      "course": 7,
+      "title": "Fixing and Reporting",
+      "description": "Prioritising findings, writing a report, remediation",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 51,
+    "fields": {
+      "course": 8,
+      "title": "Setup and First Queries",
+      "description": "Installing a database, loading a sample schema, SELECT basics",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 52,
+    "fields": {
+      "course": 8,
+      "title": "Filtering and Sorting",
+      "description": "WHERE, operators, NULL handling, ORDER BY",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 53,
+    "fields": {
+      "course": 8,
+      "title": "Joins",
+      "description": "Inner, left, self joins, and reasoning about what each returns",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 54,
+    "fields": {
+      "course": 8,
+      "title": "Aggregation",
+      "description": "GROUP BY, HAVING, window functions",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 55,
+    "fields": {
+      "course": 8,
+      "title": "Schema Design",
+      "description": "Normalisation, keys, constraints, and when to denormalise",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 56,
+    "fields": {
+      "course": 8,
+      "title": "Indexes and Query Plans",
+      "description": "How indexes work, reading EXPLAIN, fixing slow queries",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 57,
+    "fields": {
+      "course": 8,
+      "title": "Practical Problems",
+      "description": "A set of real analytical questions against a real schema",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 58,
+    "fields": {
+      "course": 9,
+      "title": "Dart and Setup",
+      "description": "Language essentials, tooling, and your first running app",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 59,
+    "fields": {
+      "course": 9,
+      "title": "Widgets and Layout",
+      "description": "The widget tree, composition, responsive layouts",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 60,
+    "fields": {
+      "course": 9,
+      "title": "Navigation",
+      "description": "Routes, arguments, nested navigation",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 61,
+    "fields": {
+      "course": 9,
+      "title": "State Management",
+      "description": "setState and its limits, then a proper state solution",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 62,
+    "fields": {
+      "course": 9,
+      "title": "Working with APIs",
+      "description": "HTTP, JSON parsing, error and loading states",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 63,
+    "fields": {
+      "course": 9,
+      "title": "Local Storage",
+      "description": "Persistence, caching, offline behaviour",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 64,
+    "fields": {
+      "course": 9,
+      "title": "Publishing",
+      "description": "Signing, building, store listings, and handling rejection",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 65,
+    "fields": {
+      "course": 10,
+      "title": "How Interfaces Are Read",
+      "description": "Visual hierarchy, scanning patterns, and attention",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 66,
+    "fields": {
+      "course": 10,
+      "title": "Typography",
+      "description": "Choosing typefaces, building a scale, line length and spacing",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 67,
+    "fields": {
+      "course": 10,
+      "title": "Layout and Spacing",
+      "description": "Grids, alignment, and a consistent spacing system",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 68,
+    "fields": {
+      "course": 10,
+      "title": "Colour",
+      "description": "Palettes, contrast requirements, and using colour to mean something",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 69,
+    "fields": {
+      "course": 10,
+      "title": "Components",
+      "description": "Buttons, forms, tables, and states people forget",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 70,
+    "fields": {
+      "course": 10,
+      "title": "Figma in Practice",
+      "description": "Auto layout, components, variants, handoff",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 71,
+    "fields": {
+      "course": 10,
+      "title": "Critique",
+      "description": "Redesigning a real interface and defending the changes",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 72,
+    "fields": {
+      "course": 11,
+      "title": "The Brief",
+      "description": "Reading a brief, asking better questions, research",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 73,
+    "fields": {
+      "course": 11,
+      "title": "Concept Development",
+      "description": "Divergent exploration, sketching, narrowing down",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 74,
+    "fields": {
+      "course": 11,
+      "title": "Mark Design",
+      "description": "Construction, geometry, testing at every size",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 75,
+    "fields": {
+      "course": 11,
+      "title": "Typography and Colour",
+      "description": "Building a system around the mark",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 76,
+    "fields": {
+      "course": 11,
+      "title": "Applications",
+      "description": "Stationery, packaging, digital, signage",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 77,
+    "fields": {
+      "course": 11,
+      "title": "Guidelines",
+      "description": "Documenting the system so others can apply it",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 78,
+    "fields": {
+      "course": 11,
+      "title": "Presentation",
+      "description": "Presenting work and handling revisions",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 79,
+    "fields": {
+      "course": 12,
+      "title": "How Search Works",
+      "description": "Crawling, indexing, ranking, and what you can influence",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 80,
+    "fields": {
+      "course": 12,
+      "title": "Technical Foundations",
+      "description": "Site structure, speed, mobile, structured data",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 81,
+    "fields": {
+      "course": 12,
+      "title": "Keyword Research",
+      "description": "Search intent, opportunity, and tools worth paying for",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 82,
+    "fields": {
+      "course": 12,
+      "title": "On-Page",
+      "description": "Titles, headings, internal linking, content structure",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 83,
+    "fields": {
+      "course": 12,
+      "title": "Content",
+      "description": "Writing pages that rank and still read well",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 84,
+    "fields": {
+      "course": 12,
+      "title": "Links",
+      "description": "Earning links, outreach, and what to avoid",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 85,
+    "fields": {
+      "course": 12,
+      "title": "Measurement",
+      "description": "Search Console, analytics setup, reporting honestly",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 86,
+    "fields": {
+      "course": 13,
+      "title": "The Transition",
+      "description": "Why management is a different job, not a promotion",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 87,
+    "fields": {
+      "course": 13,
+      "title": "One-to-Ones",
+      "description": "Structure, questions, and making the time worthwhile",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 88,
+    "fields": {
+      "course": 13,
+      "title": "Feedback",
+      "description": "Giving difficult feedback early and clearly",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 89,
+    "fields": {
+      "course": 13,
+      "title": "Team Process",
+      "description": "Planning, reviews, and rituals that are not theatre",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 90,
+    "fields": {
+      "course": 13,
+      "title": "Hiring",
+      "description": "Job descriptions, interviewing, and onboarding",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 91,
+    "fields": {
+      "course": 13,
+      "title": "Technical Judgement",
+      "description": "Staying credible while writing less code",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 92,
+    "fields": {
+      "course": 13,
+      "title": "Managing Up",
+      "description": "Communicating with your own manager and stakeholders",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 93,
+    "fields": {
+      "course": 14,
+      "title": "Spreadsheet Discipline",
+      "description": "Structure, formatting conventions, avoiding hardcoded values",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 94,
+    "fields": {
+      "course": 14,
+      "title": "Reading Financial Statements",
+      "description": "Income statement, balance sheet, cash flow, and how they connect",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 95,
+    "fields": {
+      "course": 14,
+      "title": "Revenue Modelling",
+      "description": "Driver-based forecasting rather than growth-rate guesses",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 96,
+    "fields": {
+      "course": 14,
+      "title": "Costs and Headcount",
+      "description": "Fixed vs variable, hiring plans, operating leverage",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 97,
+    "fields": {
+      "course": 14,
+      "title": "Linking the Statements",
+      "description": "Building a three-statement model that balances",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 98,
+    "fields": {
+      "course": 14,
+      "title": "Scenarios and Sensitivity",
+      "description": "Best, base, worst cases and testing assumptions",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 99,
+    "fields": {
+      "course": 14,
+      "title": "Presenting",
+      "description": "Summary outputs, charts, and defending your numbers",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 100,
+    "fields": {
+      "course": 15,
+      "title": "Your Camera",
+      "description": "Manual mode, the exposure triangle, metering",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 101,
+    "fields": {
+      "course": 15,
+      "title": "Light",
+      "description": "Reading available light, direction, quality, modifying it cheaply",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 102,
+    "fields": {
+      "course": 15,
+      "title": "Composition",
+      "description": "Framing, balance, depth, and breaking the rules deliberately",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 103,
+    "fields": {
+      "course": 15,
+      "title": "Lenses and Focus",
+      "description": "Focal length, depth of field, focusing techniques",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 104,
+    "fields": {
+      "course": 15,
+      "title": "Shooting Situations",
+      "description": "Portraits, low light, movement, difficult conditions",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 105,
+    "fields": {
+      "course": 15,
+      "title": "Editing",
+      "description": "RAW workflow, corrections, developing a consistent look",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 106,
+    "fields": {
+      "course": 15,
+      "title": "Building a Body of Work",
+      "description": "Selecting, sequencing, and presenting a set",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 107,
+    "fields": {
+      "course": 16,
+      "title": "Before You Apply",
+      "description": "Reading a job description, targeting roles, CV structure",
+      "order": 0,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 108,
+    "fields": {
+      "course": 16,
+      "title": "Preparation",
+      "description": "Researching a company properly, preparing your examples",
+      "order": 1,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 109,
+    "fields": {
+      "course": 16,
+      "title": "Answering Questions",
+      "description": "Structuring answers, staying concrete, avoiding rambling",
+      "order": 2,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 110,
+    "fields": {
+      "course": 16,
+      "title": "Difficult Moments",
+      "description": "Questions you cannot answer, gaps, and being turned down",
+      "order": 3,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 111,
+    "fields": {
+      "course": 16,
+      "title": "Technical Interviews",
+      "description": "Thinking aloud, asking clarifying questions, handling being stuck",
+      "order": 4,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 112,
+    "fields": {
+      "course": 16,
+      "title": "The Offer Conversation",
+      "description": "What to say when asked for a number first",
+      "order": 5,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  },
+  {
+    "model": "coursecontent.section",
+    "pk": 113,
+    "fields": {
+      "course": 16,
+      "title": "Negotiating",
+      "description": "Anchoring, trade-offs, and closing without damage",
+      "order": 6,
+      "created_at": "2026-08-11T12:06:06Z",
+      "updated_at": "2026-08-11T12:06:06Z"
+    }
+  }
+]

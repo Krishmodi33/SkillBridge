@@ -4,15 +4,19 @@ from django.core.mail import send_mail
 from django.utils.encoding import force_bytes
 from django.utils.http import urlsafe_base64_encode
 from rest_framework import status
-from rest_framework.generics import ListCreateAPIView
+from rest_framework.generics import CreateAPIView, ListAPIView
 from rest_framework.permissions import AllowAny,IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.views import APIView
 from rest_framework_simplejwt.serializers import TokenRefreshSerializer
 from rest_framework_simplejwt.tokens import RefreshToken
 
+from common.pagination import StandardPagination
+from common.permissions import IsAdminRole
+
 from .models import User
 from .serializer import (
+    AdminUserSerializer,
     ForgotPasswordSerializer,
     LoginSerializer,
     RegisterSerializer,
@@ -20,7 +24,11 @@ from .serializer import (
 )
 
 
-class RegisterView(ListCreateAPIView):
+class RegisterView(CreateAPIView):
+    # CreateAPIView, not ListCreateAPIView: this endpoint is AllowAny so
+    # anyone can sign up, but that means GET must not double as a public,
+    # unauthenticated dump of every user's name/email/contact. Admins list
+    # users via UserListView below instead, which requires IsAdminRole.
     queryset = User.objects.all()
     serializer_class = RegisterSerializer
     permission_classes = [AllowAny]
@@ -43,6 +51,16 @@ class RegisterView(ListCreateAPIView):
         )
 
 
+class UserListView(ListAPIView):
+    """Admin-only: every registered user, newest first. Backs the "Users"
+    page in the frontend admin area (src/app/admin/users)."""
+
+    queryset = User.objects.all().order_by("-date_joined")
+    serializer_class = AdminUserSerializer
+    permission_classes = [IsAdminRole]
+    pagination_class = StandardPagination
+
+
 class LoginView(APIView):
     permission_classes = [AllowAny]
 
@@ -61,7 +79,35 @@ class LoginView(APIView):
                     "id": user.id,
                     "username": user.username,
                     "email": user.email,
+                    # is_superuser is what every IsAdminRole-style permission
+                    # in this project actually checks today (there is no
+                    # `role` field on the User model yet). The frontend's
+                    # admin-area gate mirrors that.
+                    "is_staff": user.is_staff,
+                    "is_superuser": user.is_superuser,
                 },
+            },
+            status=status.HTTP_200_OK,
+        )
+
+
+class MeView(APIView):
+    """Returns the authenticated user, used by the frontend to hydrate a
+    session (e.g. after an access-token refresh) without a full re-login."""
+
+    permission_classes = [IsAuthenticated]
+
+    def get(self, request):
+        user = request.user
+        return Response(
+            {
+                "id": user.id,
+                "username": user.username,
+                "email": user.email,
+                "first_name": user.first_name,
+                "last_name": user.last_name,
+                "is_staff": user.is_staff,
+                "is_superuser": user.is_superuser,
             },
             status=status.HTTP_200_OK,
         )

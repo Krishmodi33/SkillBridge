@@ -89,13 +89,14 @@ class SectionContentSerializer(serializers.ModelSerializer):
 class SectionWriteSerializer(serializers.ModelSerializer):
     class Meta:
         model = Section
-        fields = ["course", "title", "description", "order"]
+        fields = ["id", "course", "title", "description", "order"]
 
 
 class LessonWriteSerializer(serializers.ModelSerializer):
     class Meta:
         model = Lesson
         fields = [
+            "id",
             "section",
             "title",
             "content_type",
