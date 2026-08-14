@@ -1,6 +1,7 @@
 from django.urls import path
 
 from .views import (
+    ContactMessageView,
     ForgotPasswordView,
     LoginView,
     LogoutView,
@@ -20,4 +21,5 @@ urlpatterns = [
     path("reset-password/", ResetPasswordView.as_view(), name="reset-password"),
     path("me/", MeView.as_view(), name="me"),
     path("users/", UserListView.as_view(), name="user-list"),
+    path("contact/", ContactMessageView.as_view(), name="contact"),
 ]

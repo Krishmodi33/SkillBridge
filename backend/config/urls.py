@@ -14,6 +14,8 @@ Including another URLconf
     1. Import the include() function: from django.urls import include, path
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
+from django.conf import settings
+from django.conf.urls.static import static
 from django.contrib import admin
 from django.urls import include, path
 
@@ -26,3 +28,9 @@ urlpatterns = [
     path('api/enrollments/', include('enrollments.urls')),
     path('api/payments/', include('payments.urls')),
 ]
+
+# MEDIA_URL/MEDIA_ROOT alone don't serve anything -- Django needs this
+# explicit route in dev (a real webserver/CDN does it in production, so
+# this is gated on DEBUG rather than added unconditionally).
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

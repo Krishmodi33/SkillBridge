@@ -1,12 +1,7 @@
 import { NextResponse } from "next/server";
-import { API_URL, COOKIES } from "@/lib/config";
-
-const baseCookie = {
-  httpOnly: true,
-  sameSite: "lax",
-  secure: process.env.NODE_ENV === "production",
-  path: "/",
-};
+import { API_URL } from "@/lib/config";
+import { setAuthCookies } from "@/lib/authCookies";
+import { flattenDrfError } from "@/lib/drfErrors";
 
 export async function POST(request) {
   let body;
@@ -41,11 +36,7 @@ export async function POST(request) {
   const data = await loginRes.json().catch(() => ({}));
 
   if (!loginRes.ok) {
-    const message =
-      data?.non_field_errors?.[0] ||
-      data?.detail ||
-      Object.values(data || {})[0]?.[0] ||
-      "Invalid username or password.";
+    const message = flattenDrfError(data, "Invalid username or password.");
     return NextResponse.json({ error: message }, { status: loginRes.status });
   }
 
@@ -61,17 +52,5 @@ export async function POST(request) {
     },
   });
 
-  // Access token life matches SIMPLE_JWT.ACCESS_TOKEN_LIFETIME (8 hours);
-  // src/proxy.js refreshes it before it expires on every /admin request.
-  response.cookies.set(COOKIES.access, access, { ...baseCookie, maxAge: 60 * 60 * 8 });
-  response.cookies.set(COOKIES.refresh, refresh, {
-    ...baseCookie,
-    maxAge: 60 * 60 * 24 * 7,
-  });
-  response.cookies.set(COOKIES.role, isAdmin ? "admin" : "user", {
-    ...baseCookie,
-    maxAge: 60 * 60 * 24 * 7,
-  });
-
-  return response;
+  return setAuthCookies(response, { access, refresh, isAdmin });
 }

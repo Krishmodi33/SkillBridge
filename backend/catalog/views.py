@@ -46,7 +46,9 @@ class CourseViewSet(ModelViewSet):
     pagination_class = StandardPagination
     lookup_field = "slug"
     filterset_class = CourseFilter
-    search_fields = ["title", "short_description", "description"]
+    # Title only -- matching inside short_description/description surfaced
+    # courses whose name had nothing to do with what was typed.
+    search_fields = ["title"]
     ordering_fields = ["created_at", "price", "title", "duration_minutes"]
     ordering = ["-created_at"]
 
@@ -74,10 +76,22 @@ class CourseViewSet(ModelViewSet):
     @action(detail=False, methods=["get"])
     def featured(self, request):
         """Homepage hero row."""
-        qs = self.get_queryset().filter(is_featured=True)[:8]
+        qs = self.get_queryset().filter(is_featured=True)[:12]
         return Response(CourseListSerializer(qs, many=True, context={"request": request}).data)
 
     @action(detail=False, methods=["get"])
     def newest(self, request):
         qs = self.get_queryset().order_by("-published_at")[:8]
+        return Response(CourseListSerializer(qs, many=True, context={"request": request}).data)
+
+    @action(detail=False, methods=["get"])
+    def trending(self, request):
+        """Highest enrollment right now -- the homepage's 'Trending' row.
+
+        Tiebreaks oldest-first (rather than newest-first, like `newest`
+        does) so a course has to have actually been live and earning
+        enrollments to rank here, instead of this just becoming a second
+        "recently published" list.
+        """
+        qs = self.get_queryset().order_by("-enrolled_count", "created_at")[:8]
         return Response(CourseListSerializer(qs, many=True, context={"request": request}).data)

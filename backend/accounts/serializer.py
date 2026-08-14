@@ -60,6 +60,7 @@ class AdminUserSerializer(serializers.ModelSerializer):
             "age",
             "gender",
             "contact",
+            "avatar",
             "is_active",
             "is_staff",
             "is_superuser",
@@ -82,6 +83,11 @@ class LoginSerializer(serializers.Serializer):
 
 class ForgotPasswordSerializer(serializers.Serializer):
     email = serializers.EmailField()
+
+
+class ContactMessageSerializer(serializers.Serializer):
+    subject = serializers.CharField(max_length=200)
+    message = serializers.CharField(max_length=5000)
 
 
 class ResetPasswordSerializer(serializers.Serializer):

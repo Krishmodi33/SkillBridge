@@ -23,9 +23,14 @@ export async function djangoJson(path, opts) {
   const res = await djangoFetch(path, opts);
   if (!res.ok) {
     const text = await res.text().catch(() => "");
-    throw new Error(
+    const err = new Error(
       `Django request failed (${res.status}) for ${path}: ${text.slice(0, 300)}`
     );
+    // Additive -- existing callers only ever read .message. Lets callers
+    // that care (e.g. a detail page) branch a 404 into notFound() instead
+    // of a generic error state.
+    err.status = res.status;
+    throw err;
   }
   return res.json();
 }

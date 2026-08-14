@@ -24,6 +24,7 @@ def _access_context(request, course):
     user = request.user
     has_access = False
     completed_lesson_ids = set()
+    enrollment_id = None
 
     if user.is_authenticated:
         if user.is_superuser or getattr(user, "role", None) in ("ADMIN", "INSTRUCTOR"):
@@ -36,6 +37,7 @@ def _access_context(request, course):
             ).first()
             if enrollment:
                 has_access = True
+                enrollment_id = enrollment.id
                 completed_lesson_ids = set(
                     LessonProgress.objects.filter(
                         enrollment=enrollment, is_completed=True
@@ -45,6 +47,7 @@ def _access_context(request, course):
     return {
         "has_access": has_access,
         "completed_lesson_ids": completed_lesson_ids,
+        "enrollment_id": enrollment_id,
         "request": request,
     }
 
@@ -79,6 +82,7 @@ class CourseContentView(APIView):
                     ),
                 },
                 "has_access": context["has_access"],
+                "enrollment_id": context["enrollment_id"],
                 "sections": SectionContentSerializer(
                     sections, many=True, context=context
                 ).data,

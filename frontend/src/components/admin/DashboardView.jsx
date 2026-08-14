@@ -1,28 +1,13 @@
 "use client";
 
-import Avatar from "@mui/material/Avatar";
-import Box from "@mui/material/Box";
-import Card from "@mui/material/Card";
-import CardHeader from "@mui/material/CardHeader";
-import Chip from "@mui/material/Chip";
-import Grid from "@mui/material/Grid";
-import Stack from "@mui/material/Stack";
-import Table from "@mui/material/Table";
-import TableBody from "@mui/material/TableBody";
-import TableCell from "@mui/material/TableCell";
-import TableContainer from "@mui/material/TableContainer";
-import TableHead from "@mui/material/TableHead";
-import TableRow from "@mui/material/TableRow";
-import Typography from "@mui/material/Typography";
-import useMediaQuery from "@mui/material/useMediaQuery";
-import { useTheme } from "@mui/material/styles";
-import { BarChart } from "@mui/x-charts/BarChart";
-import MenuBookRoundedIcon from "@mui/icons-material/MenuBookRounded";
-import AssignmentIndRoundedIcon from "@mui/icons-material/AssignmentIndRounded";
-import SchoolRoundedIcon from "@mui/icons-material/SchoolRounded";
-import PaymentsRoundedIcon from "@mui/icons-material/PaymentsRounded";
-import GroupRoundedIcon from "@mui/icons-material/GroupRounded";
+import { Bar, BarChart, CartesianGrid, XAxis, YAxis } from "recharts";
+import { BookOpen, ClipboardList, CreditCard, GraduationCap, Users } from "lucide-react";
+import { Avatar, AvatarFallback } from "@/components/ui/avatar";
+import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
+import { ChartContainer, ChartTooltip, ChartTooltipContent } from "@/components/ui/chart";
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import StatCard from "./StatCard";
+import StatusBadge from "./StatusBadge";
 
 const currency = new Intl.NumberFormat("en-IN", {
   style: "currency",
@@ -30,137 +15,115 @@ const currency = new Intl.NumberFormat("en-IN", {
   maximumFractionDigits: 0,
 });
 
-const STATUS_COLOR = {
+const STATUS_TONE = {
   PENDING: "warning",
   ACTIVE: "info",
   COMPLETED: "success",
-  CANCELLED: "default",
+  CANCELLED: "neutral",
   REFUNDED: "error",
 };
 
-function StatusChip({ status }) {
-  return <Chip size="small" label={status} color={STATUS_COLOR[status] ?? "default"} />;
-}
+const chartConfig = {
+  count: { label: "Enrollments", color: "var(--chart-1)" },
+};
 
 export default function DashboardView({ stats, enrollmentBreakdown, recentEnrollments }) {
-  const theme = useTheme();
-  const isMobile = useMediaQuery(theme.breakpoints.down("sm"));
-
   const statCards = [
-    { title: "Users", value: stats.users, icon: GroupRoundedIcon, color: "warning" },
-    { title: "Courses", value: stats.courses, icon: MenuBookRoundedIcon, color: "primary" },
-    { title: "Enrollments", value: stats.enrollments, icon: AssignmentIndRoundedIcon, color: "info" },
-    { title: "Instructors", value: stats.instructors, icon: SchoolRoundedIcon, color: "secondary" },
+    { title: "Users", value: stats.users, icon: Users, color: "warning" },
+    { title: "Courses", value: stats.courses, icon: BookOpen, color: "primary" },
+    { title: "Enrollments", value: stats.enrollments, icon: ClipboardList, color: "info" },
+    { title: "Instructors", value: stats.instructors, icon: GraduationCap, color: "secondary" },
     {
       title: `Revenue · ${stats.paidOrders} paid orders`,
       value: currency.format(stats.revenue),
-      icon: PaymentsRoundedIcon,
+      icon: CreditCard,
       color: "success",
     },
   ];
 
   return (
-    <Box>
-      <Typography variant="h4" sx={{ mb: 0.5 }}>
-        Dashboard
-      </Typography>
-      <Typography variant="body2" color="text.secondary" sx={{ mb: { xs: 3, md: 4 } }}>
+    <div>
+      <h1 className="text-2xl font-semibold text-foreground">Dashboard</h1>
+      <p className="mt-0.5 mb-6 text-sm text-muted-foreground md:mb-8">
         Live data from the SkillBridge API.
-      </Typography>
+      </p>
 
-      <Grid container spacing={{ xs: 2, sm: 3 }} sx={{ mb: { xs: 3, md: 4 } }}>
+      <div className="mb-6 grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 md:grid-cols-3 lg:grid-cols-5 md:mb-8">
         {statCards.map((card) => (
-          <Grid key={card.title} size={{ xs: 12, sm: 6, md: 4, lg: 2.4 }}>
-            <StatCard {...card} />
-          </Grid>
+          <StatCard key={card.title} {...card} />
         ))}
-      </Grid>
+      </div>
 
-      <Grid container spacing={{ xs: 2, sm: 3 }}>
-        <Grid size={{ xs: 12, md: 5 }}>
-          <Card sx={{ height: "100%" }}>
-            <CardHeader title="Enrollments by status" />
-            <Box sx={{ px: { xs: 1, sm: 2 }, pb: 2, overflowX: "auto" }}>
-              <BarChart
-                height={isMobile ? 220 : 280}
-                series={[
-                  {
-                    data: enrollmentBreakdown.map((e) => e.count),
-                    label: "Enrollments",
-                    color: "#00A76F",
-                  },
-                ]}
-                xAxis={[{ data: enrollmentBreakdown.map((e) => e.status), scaleType: "band" }]}
-                grid={{ horizontal: true }}
-              />
-            </Box>
-          </Card>
-        </Grid>
+      <div className="grid grid-cols-1 gap-3 sm:gap-4 md:grid-cols-12">
+        <Card className="md:col-span-5">
+          <CardHeader>
+            <CardTitle>Enrollments by status</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <ChartContainer config={chartConfig} className="aspect-auto h-56 w-full sm:h-64">
+              <BarChart data={enrollmentBreakdown} margin={{ left: -20 }}>
+                <CartesianGrid vertical={false} />
+                <XAxis dataKey="status" tickLine={false} axisLine={false} tickMargin={8} fontSize={11} />
+                <YAxis tickLine={false} axisLine={false} width={40} fontSize={11} allowDecimals={false} />
+                <ChartTooltip cursor={{ fill: "var(--muted)", radius: 6 }} content={<ChartTooltipContent />} />
+                <Bar
+                  dataKey="count"
+                  fill="var(--color-count)"
+                  radius={[6, 6, 0, 0]}
+                  activeBar={{ fillOpacity: 0.85 }}
+                />
+              </BarChart>
+            </ChartContainer>
+          </CardContent>
+        </Card>
 
-        <Grid size={{ xs: 12, md: 7 }}>
-          <Card sx={{ height: "100%" }}>
-            <CardHeader title="Recent enrollments" />
-            <TableContainer sx={{ maxWidth: "100%" }}>
-              <Table size="small" sx={{ minWidth: 480 }}>
-                <TableHead>
+        <Card className="md:col-span-7">
+          <CardHeader>
+            <CardTitle>Recent enrollments</CardTitle>
+          </CardHeader>
+          <CardContent className="px-0">
+            <Table>
+              <TableHeader>
+                <TableRow>
+                  <TableHead className="pl-4">Student</TableHead>
+                  <TableHead>Course</TableHead>
+                  <TableHead className="pr-4 text-right">Status</TableHead>
+                </TableRow>
+              </TableHeader>
+              <TableBody>
+                {recentEnrollments.length === 0 && (
                   <TableRow>
-                    <TableCell>Student</TableCell>
-                    <TableCell>Course</TableCell>
-                    <TableCell align="right">Status</TableCell>
+                    <TableCell colSpan={3} className="py-6 text-center whitespace-normal text-muted-foreground">
+                      No enrollments yet.
+                    </TableCell>
                   </TableRow>
-                </TableHead>
-                <TableBody>
-                  {recentEnrollments.length === 0 && (
-                    <TableRow>
-                      <TableCell colSpan={3}>
-                        <Typography variant="body2" color="text.secondary" sx={{ py: 2 }}>
-                          No enrollments yet.
-                        </Typography>
-                      </TableCell>
-                    </TableRow>
-                  )}
-                  {recentEnrollments.map((row) => (
-                    <TableRow key={row.id} hover>
-                      <TableCell>
-                        <Stack direction="row" spacing={1.5} sx={{ alignItems: "center" }}>
-                          <Avatar
-                            sx={{
-                              width: 28,
-                              height: 28,
-                              fontSize: 12,
-                              bgcolor: "grey.300",
-                              color: "grey.800",
-                              flexShrink: 0,
-                            }}
-                          >
+                )}
+                {recentEnrollments.map((row) => (
+                  <TableRow key={row.id}>
+                    <TableCell className="pl-4">
+                      <div className="flex items-center gap-2.5">
+                        <Avatar size="sm">
+                          <AvatarFallback className="text-xs">
                             {(row.username || "?").slice(0, 2).toUpperCase()}
-                          </Avatar>
-                          <Box sx={{ minWidth: 0 }}>
-                            <Typography variant="body2" fontWeight={600} noWrap>
-                              {row.username}
-                            </Typography>
-                            <Typography variant="caption" color="text.secondary" noWrap>
-                              {row.user_email}
-                            </Typography>
-                          </Box>
-                        </Stack>
-                      </TableCell>
-                      <TableCell sx={{ maxWidth: 160 }}>
-                        <Typography variant="body2" noWrap>
-                          {row.course_title}
-                        </Typography>
-                      </TableCell>
-                      <TableCell align="right">
-                        <StatusChip status={row.status} />
-                      </TableCell>
-                    </TableRow>
-                  ))}
-                </TableBody>
-              </Table>
-            </TableContainer>
-          </Card>
-        </Grid>
-      </Grid>
-    </Box>
+                          </AvatarFallback>
+                        </Avatar>
+                        <div className="min-w-0">
+                          <p className="truncate text-sm font-medium text-foreground">{row.username}</p>
+                          <p className="truncate text-xs text-muted-foreground">{row.user_email}</p>
+                        </div>
+                      </div>
+                    </TableCell>
+                    <TableCell className="max-w-40 truncate">{row.course_title}</TableCell>
+                    <TableCell className="pr-4 text-right">
+                      <StatusBadge label={row.status} tone={STATUS_TONE[row.status] ?? "neutral"} />
+                    </TableCell>
+                  </TableRow>
+                ))}
+              </TableBody>
+            </Table>
+          </CardContent>
+        </Card>
+      </div>
+    </div>
   );
 }

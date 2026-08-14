@@ -1,29 +1,27 @@
 "use client";
 
-import Button from "@mui/material/Button";
-import Dialog from "@mui/material/Dialog";
-import DialogActions from "@mui/material/DialogActions";
-import DialogContent from "@mui/material/DialogContent";
-import DialogContentText from "@mui/material/DialogContentText";
-import DialogTitle from "@mui/material/DialogTitle";
+import { Button } from "@/components/ui/button";
+import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
 export default function DeleteConfirmDialog({ open, itemLabel, busy, onCancel, onConfirm }) {
   return (
-    <Dialog open={open} onClose={busy ? undefined : onCancel} maxWidth="xs" fullWidth>
-      <DialogTitle>Delete {itemLabel}?</DialogTitle>
-      <DialogContent>
-        <DialogContentText>
-          This can&apos;t be undone. {itemLabel} will be permanently removed.
-        </DialogContentText>
+    <Dialog open={open} onOpenChange={(next) => !next && !busy && onCancel()}>
+      <DialogContent showCloseButton={!busy} className="sm:max-w-xs">
+        <DialogHeader className="pr-6">
+          <DialogTitle>Delete {itemLabel}?</DialogTitle>
+          <DialogDescription>
+            This can&apos;t be undone. {itemLabel} will be permanently removed.
+          </DialogDescription>
+        </DialogHeader>
+        <DialogFooter>
+          <Button variant="outline" onClick={onCancel} disabled={busy}>
+            Cancel
+          </Button>
+          <Button variant="destructive" onClick={onConfirm} disabled={busy}>
+            {busy ? "Deleting…" : "Delete"}
+          </Button>
+        </DialogFooter>
       </DialogContent>
-      <DialogActions sx={{ px: 3, pb: 2.5 }}>
-        <Button onClick={onCancel} disabled={busy}>
-          Cancel
-        </Button>
-        <Button onClick={onConfirm} color="error" variant="contained" disabled={busy}>
-          {busy ? "Deleting…" : "Delete"}
-        </Button>
-      </DialogActions>
     </Dialog>
   );
 }

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { toast } from "sonner";
 import { createResource, updateResource, deleteResource, getResource } from "@/lib/adminClient";
 import { detailPath } from "@/lib/adminResources";
 
@@ -24,10 +25,12 @@ function normalizeDetail(resource, detail, fallbackRow) {
 
 /**
  * Shared state machine behind every admin resource table: an add/edit form
- * dialog, a delete confirmation, and a success/error snackbar. Mutations go
- * through lib/adminClient.js (the /api/admin-data proxy); on success the
- * table's data reloads via router.refresh() rather than local state
- * patching, since the server page is the source of truth for pagination.
+ * dialog and a delete confirmation. Mutations go through lib/adminClient.js
+ * (the /api/admin-data proxy); on success the table's data reloads via
+ * router.refresh() rather than local state patching, since the server page
+ * is the source of truth for pagination. Success/error feedback is a sonner
+ * toast rather than local state, since it doesn't need to survive the
+ * component that triggered it.
  */
 export function useResourceCrud(resource) {
   const router = useRouter();
@@ -36,7 +39,6 @@ export function useResourceCrud(resource) {
   const [loadingRowKey, setLoadingRowKey] = useState(null);
   const [deletingRow, setDeletingRow] = useState(null);
   const [deleteBusy, setDeleteBusy] = useState(false);
-  const [snackbar, setSnackbar] = useState(null);
 
   const openCreate = () => {
     setEditingRow(null);
@@ -51,7 +53,7 @@ export function useResourceCrud(resource) {
       setEditingRow(normalizeDetail(resource, detail, row));
       setFormOpen(true);
     } catch (err) {
-      setSnackbar({ severity: "error", message: `Couldn't load details: ${err.message}` });
+      toast.error(`Couldn't load details: ${err.message}`);
     } finally {
       setLoadingRowKey(null);
     }
@@ -66,7 +68,7 @@ export function useResourceCrud(resource) {
       await createResource(resource.apiBase, payload, isMultipart);
     }
     setFormOpen(false);
-    setSnackbar({ severity: "success", message: editingRow ? "Changes saved." : "Created." });
+    toast.success(editingRow ? "Changes saved." : "Created.");
     router.refresh();
   }
 
@@ -75,11 +77,11 @@ export function useResourceCrud(resource) {
     setDeleteBusy(true);
     try {
       await deleteResource(detailPath(resource, deletingRow));
-      setSnackbar({ severity: "success", message: "Deleted." });
+      toast.success("Deleted.");
       setDeletingRow(null);
       router.refresh();
     } catch (err) {
-      setSnackbar({ severity: "error", message: err.message });
+      toast.error(err.message);
     } finally {
       setDeleteBusy(false);
     }
@@ -97,7 +99,5 @@ export function useResourceCrud(resource) {
     setDeletingRow,
     deleteBusy,
     confirmDelete,
-    snackbar,
-    setSnackbar,
   };
 }

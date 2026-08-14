@@ -2,39 +2,31 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import Avatar from "@mui/material/Avatar";
-import Box from "@mui/material/Box";
-import Button from "@mui/material/Button";
-import Card from "@mui/material/Card";
-import Chip from "@mui/material/Chip";
-import Dialog from "@mui/material/Dialog";
-import DialogActions from "@mui/material/DialogActions";
-import DialogContent from "@mui/material/DialogContent";
-import DialogTitle from "@mui/material/DialogTitle";
-import IconButton from "@mui/material/IconButton";
-import LinearProgress from "@mui/material/LinearProgress";
-import MenuItem from "@mui/material/MenuItem";
-import Pagination from "@mui/material/Pagination";
-import Stack from "@mui/material/Stack";
-import Table from "@mui/material/Table";
-import TableBody from "@mui/material/TableBody";
-import TableCell from "@mui/material/TableCell";
-import TableContainer from "@mui/material/TableContainer";
-import TableHead from "@mui/material/TableHead";
-import TableRow from "@mui/material/TableRow";
-import TextField from "@mui/material/TextField";
-import Typography from "@mui/material/Typography";
-import DeleteOutlineRoundedIcon from "@mui/icons-material/DeleteOutlineRounded";
-import EditRoundedIcon from "@mui/icons-material/EditRounded";
+import { toast } from "sonner";
+import { Avatar, AvatarFallback } from "@/components/ui/avatar";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
+import {
+  Dialog,
+  DialogContent,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { updateResource, deleteResource } from "@/lib/adminClient";
 import DeleteConfirmDialog from "./DeleteConfirmDialog";
-import CrudSnackbar from "./CrudSnackbar";
+import ResourceHeader from "./ResourceHeader";
+import ResourcePagination from "./ResourcePagination";
+import RowActions from "./RowActions";
+import StatusBadge from "./StatusBadge";
 
-const STATUS_COLOR = {
+const STATUS_TONE = {
   PENDING: "warning",
   ACTIVE: "info",
   COMPLETED: "success",
-  CANCELLED: "default",
+  CANCELLED: "neutral",
   REFUNDED: "error",
 };
 const STATUSES = ["PENDING", "ACTIVE", "COMPLETED", "CANCELLED", "REFUNDED"];
@@ -71,35 +63,40 @@ function StatusDialog({ row, onClose, onSaved }) {
   }
 
   return (
-    <Dialog open={Boolean(row)} onClose={busy ? undefined : onClose} maxWidth="xs" fullWidth>
-      <DialogTitle>Change enrollment status</DialogTitle>
-      <DialogContent>
-        <Stack spacing={2} sx={{ pt: 1 }}>
-          {error && (
-            <Typography variant="body2" color="error">
-              {error}
-            </Typography>
-          )}
-          <Typography variant="body2" color="text.secondary">
+    <Dialog open={Boolean(row)} onOpenChange={(next) => !next && !busy && onClose()}>
+      <DialogContent showCloseButton={!busy} className="sm:max-w-xs">
+        <DialogHeader>
+          <DialogTitle>Change enrollment status</DialogTitle>
+        </DialogHeader>
+
+        <div className="flex flex-col gap-3">
+          {error && <p className="text-sm text-destructive">{error}</p>}
+          <p className="text-sm text-muted-foreground">
             {row?.username} · {row?.course_title}
-          </Typography>
-          <TextField select label="Status" value={status} onChange={(e) => setStatus(e.target.value)}>
-            {STATUSES.map((s) => (
-              <MenuItem key={s} value={s}>
-                {s}
-              </MenuItem>
-            ))}
-          </TextField>
-        </Stack>
+          </p>
+          <Select value={status} onValueChange={setStatus}>
+            <SelectTrigger className="w-full">
+              <SelectValue />
+            </SelectTrigger>
+            <SelectContent>
+              {STATUSES.map((s) => (
+                <SelectItem key={s} value={s}>
+                  {s}
+                </SelectItem>
+              ))}
+            </SelectContent>
+          </Select>
+        </div>
+
+        <DialogFooter>
+          <Button variant="outline" onClick={onClose} disabled={busy}>
+            Cancel
+          </Button>
+          <Button onClick={handleSave} disabled={busy}>
+            {busy ? "Saving…" : "Save"}
+          </Button>
+        </DialogFooter>
       </DialogContent>
-      <DialogActions sx={{ px: 3, pb: 2.5 }}>
-        <Button onClick={onClose} disabled={busy}>
-          Cancel
-        </Button>
-        <Button variant="contained" onClick={handleSave} disabled={busy}>
-          {busy ? "Saving…" : "Save"}
-        </Button>
-      </DialogActions>
     </Dialog>
   );
 }
@@ -111,124 +108,95 @@ export default function EnrollmentsTable({ rows, count, page, pageSize }) {
   const [statusRow, setStatusRow] = useState(null);
   const [deletingRow, setDeletingRow] = useState(null);
   const [deleteBusy, setDeleteBusy] = useState(false);
-  const [snackbar, setSnackbar] = useState(null);
 
   async function confirmDelete() {
     if (!deletingRow) return;
     setDeleteBusy(true);
     try {
       await deleteResource(`/api/enrollments/enrollments/${deletingRow.id}/`);
-      setSnackbar({ severity: "success", message: "Enrollment deleted." });
+      toast.success("Enrollment deleted.");
       setDeletingRow(null);
       router.refresh();
     } catch (err) {
-      setSnackbar({ severity: "error", message: err.message });
+      toast.error(err.message);
     } finally {
       setDeleteBusy(false);
     }
   }
 
   return (
-    <Box>
-      <Stack direction="row" spacing={1} sx={{ alignItems: "baseline", mb: 0.5 }}>
-        <Typography variant="h4">Enrollments</Typography>
-        <Typography variant="body2" color="text.secondary">
-          {count} total
-        </Typography>
-      </Stack>
-      <Typography variant="body2" color="text.secondary" sx={{ mb: 4 }}>
-        Live from /api/enrollments/enrollments/. Created automatically at checkout -- admins can
-        override status or remove a row here.
-      </Typography>
+    <div>
+      <ResourceHeader
+        title="Enrollments"
+        count={count}
+        description="Live from /api/enrollments/enrollments/. Created automatically at checkout -- admins can override status or remove a row here."
+      />
 
-      <Card>
-        <TableContainer>
-          <Table>
-            <TableHead>
+      <Card className="py-0">
+        <Table>
+          <TableHeader>
+            <TableRow>
+              <TableHead className="pl-4">Student</TableHead>
+              <TableHead>Course</TableHead>
+              <TableHead>Status</TableHead>
+              <TableHead className="w-40">Progress</TableHead>
+              <TableHead className="text-right">Enrolled</TableHead>
+              <TableHead className="pr-4 text-right">Actions</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
+            {rows.length === 0 && (
               <TableRow>
-                <TableCell>Student</TableCell>
-                <TableCell>Course</TableCell>
-                <TableCell>Status</TableCell>
-                <TableCell sx={{ width: 160 }}>Progress</TableCell>
-                <TableCell align="right">Enrolled</TableCell>
-                <TableCell align="right">Actions</TableCell>
+                <TableCell colSpan={6} className="py-8 text-center whitespace-normal text-muted-foreground">
+                  No enrollments yet.
+                </TableCell>
               </TableRow>
-            </TableHead>
-            <TableBody>
-              {rows.length === 0 && (
-                <TableRow>
-                  <TableCell colSpan={6}>
-                    <Typography variant="body2" color="text.secondary" sx={{ py: 3 }}>
-                      No enrollments yet.
-                    </Typography>
-                  </TableCell>
-                </TableRow>
-              )}
-              {rows.map((row) => (
-                <TableRow key={row.id} hover>
-                  <TableCell>
-                    <Stack direction="row" spacing={1.5} sx={{ alignItems: "center" }}>
-                      <Avatar
-                        sx={{
-                          width: 32,
-                          height: 32,
-                          fontSize: 12,
-                          bgcolor: "grey.300",
-                          color: "grey.800",
-                        }}
-                      >
+            )}
+            {rows.map((row) => (
+              <TableRow key={row.id}>
+                <TableCell className="pl-4">
+                  <div className="flex items-center gap-2.5">
+                    <Avatar size="sm">
+                      <AvatarFallback className="text-xs">
                         {(row.username || "?").slice(0, 2).toUpperCase()}
-                      </Avatar>
-                      <Box sx={{ minWidth: 0 }}>
-                        <Typography variant="body2" fontWeight={600} noWrap>
-                          {row.username}
-                        </Typography>
-                        <Typography variant="caption" color="text.secondary" noWrap>
-                          {row.user_email}
-                        </Typography>
-                      </Box>
-                    </Stack>
-                  </TableCell>
-                  <TableCell>{row.course_title}</TableCell>
-                  <TableCell>
-                    <Chip size="small" label={row.status} color={STATUS_COLOR[row.status] ?? "default"} />
-                  </TableCell>
-                  <TableCell>
-                    <Stack spacing={0.5}>
-                      <LinearProgress
-                        variant="determinate"
-                        value={row.progress_percent ?? 0}
-                        sx={{ height: 6, borderRadius: 3 }}
+                      </AvatarFallback>
+                    </Avatar>
+                    <div className="min-w-0">
+                      <p className="max-w-36 truncate text-sm font-medium text-foreground">{row.username}</p>
+                      <p className="truncate text-xs text-muted-foreground">{row.user_email}</p>
+                    </div>
+                  </div>
+                </TableCell>
+                <TableCell className="max-w-44 truncate">{row.course_title}</TableCell>
+                <TableCell>
+                  <StatusBadge label={row.status} tone={STATUS_TONE[row.status] ?? "neutral"} />
+                </TableCell>
+                <TableCell>
+                  <div className="flex flex-col gap-1">
+                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
+                      <div
+                        className="h-full rounded-full bg-primary transition-[width]"
+                        style={{ width: `${Math.min(100, Math.max(0, row.progress_percent ?? 0))}%` }}
                       />
-                      <Typography variant="caption" color="text.secondary">
-                        {row.completed_lessons}/{row.total_lessons} lessons
-                      </Typography>
-                    </Stack>
-                  </TableCell>
-                  <TableCell align="right">{formatDate(row.enrolled_at || row.created_at)}</TableCell>
-                  <TableCell align="right">
-                    <IconButton size="small" onClick={() => setStatusRow(row)}>
-                      <EditRoundedIcon fontSize="small" />
-                    </IconButton>
-                    <IconButton size="small" color="error" onClick={() => setDeletingRow(row)}>
-                      <DeleteOutlineRoundedIcon fontSize="small" />
-                    </IconButton>
-                  </TableCell>
-                </TableRow>
-              ))}
-            </TableBody>
-          </Table>
-        </TableContainer>
+                    </div>
+                    <span className="text-xs text-muted-foreground">
+                      {row.completed_lessons}/{row.total_lessons} lessons
+                    </span>
+                  </div>
+                </TableCell>
+                <TableCell className="text-right">{formatDate(row.enrolled_at || row.created_at)}</TableCell>
+                <TableCell className="pr-4 text-right">
+                  <RowActions onEdit={() => setStatusRow(row)} onDelete={() => setDeletingRow(row)} />
+                </TableCell>
+              </TableRow>
+            ))}
+          </TableBody>
+        </Table>
 
         {pageCount > 1 && (
-          <Stack direction="row" sx={{ justifyContent: "flex-end", p: 2 }}>
-            <Pagination
-              page={page}
-              count={pageCount}
-              color="primary"
-              onChange={(_, value) => router.push(`/admin/enrollments?page=${value}`)}
-            />
-          </Stack>
+          <div className="border-t p-3">
+            <ResourcePagination page={page} pageCount={pageCount} basePath="/admin/enrollments" />
+          </div>
         )}
       </Card>
 
@@ -238,7 +206,7 @@ export default function EnrollmentsTable({ rows, count, page, pageSize }) {
           onClose={() => setStatusRow(null)}
           onSaved={() => {
             setStatusRow(null);
-            setSnackbar({ severity: "success", message: "Status updated." });
+            toast.success("Status updated.");
             router.refresh();
           }}
         />
@@ -250,7 +218,6 @@ export default function EnrollmentsTable({ rows, count, page, pageSize }) {
         onCancel={() => setDeletingRow(null)}
         onConfirm={confirmDelete}
       />
-      <CrudSnackbar snackbar={snackbar} onClose={() => setSnackbar(null)} />
-    </Box>
+    </div>
   );
 }

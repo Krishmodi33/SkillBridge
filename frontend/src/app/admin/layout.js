@@ -1,13 +1,5 @@
-import { Public_Sans } from "next/font/google";
-import ThemeRegistry from "@/theme/ThemeRegistry";
 import AdminShell from "@/components/admin/AdminShell";
 import { adminGet } from "@/lib/adminApi";
-
-const publicSans = Public_Sans({
-  subsets: ["latin"],
-  variable: "--font-public-sans",
-  display: "swap",
-});
 
 export const metadata = {
   title: "SkillBridge Admin",
@@ -23,11 +15,5 @@ export default async function AdminLayout({ children }) {
     user = null;
   }
 
-  return (
-    <div className={publicSans.variable}>
-      <ThemeRegistry>
-        <AdminShell user={user}>{children}</AdminShell>
-      </ThemeRegistry>
-    </div>
-  );
+  return <AdminShell user={user}>{children}</AdminShell>;
 }

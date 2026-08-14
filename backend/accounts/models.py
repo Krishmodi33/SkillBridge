@@ -15,6 +15,7 @@ class User(AbstractUser):
         blank=True,
     )
     contact = models.CharField(max_length=15, blank=True, null=True)
+    avatar = models.ImageField(upload_to="avatars/", null=True, blank=True)
 
     def __str__(self):
         return self.username

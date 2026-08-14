@@ -1,6 +1,6 @@
 from django.conf import settings
 from django.contrib.auth.tokens import PasswordResetTokenGenerator
-from django.core.mail import send_mail
+from django.core.mail import EmailMessage, send_mail
 from django.utils.encoding import force_bytes
 from django.utils.http import urlsafe_base64_encode
 from rest_framework import status
@@ -17,11 +17,18 @@ from common.permissions import IsAdminRole
 from .models import User
 from .serializer import (
     AdminUserSerializer,
+    ContactMessageSerializer,
     ForgotPasswordSerializer,
     LoginSerializer,
     RegisterSerializer,
     ResetPasswordSerializer,
 )
+
+
+def _avatar_url(request, user):
+    if not user.avatar:
+        return None
+    return request.build_absolute_uri(user.avatar.url)
 
 
 class RegisterView(CreateAPIView):
@@ -85,6 +92,7 @@ class LoginView(APIView):
                     # admin-area gate mirrors that.
                     "is_staff": user.is_staff,
                     "is_superuser": user.is_superuser,
+                    "avatar": _avatar_url(request, user),
                 },
             },
             status=status.HTTP_200_OK,
@@ -93,7 +101,8 @@ class LoginView(APIView):
 
 class MeView(APIView):
     """Returns the authenticated user, used by the frontend to hydrate a
-    session (e.g. after an access-token refresh) without a full re-login."""
+    session (e.g. after an access-token refresh) without a full re-login.
+    Also the profile-settings endpoint: PATCH updates name/avatar."""
 
     permission_classes = [IsAuthenticated]
 
@@ -108,9 +117,28 @@ class MeView(APIView):
                 "last_name": user.last_name,
                 "is_staff": user.is_staff,
                 "is_superuser": user.is_superuser,
+                "avatar": _avatar_url(request, user),
             },
             status=status.HTTP_200_OK,
         )
+
+    def patch(self, request):
+        user = request.user
+        fields = []
+
+        for field in ("first_name", "last_name"):
+            if field in request.data:
+                setattr(user, field, request.data[field])
+                fields.append(field)
+
+        if "avatar" in request.FILES:
+            user.avatar = request.FILES["avatar"]
+            fields.append("avatar")
+
+        if fields:
+            user.save(update_fields=fields)
+
+        return self.get(request)
 
 
 class TokenRefreshView(APIView):
@@ -179,6 +207,40 @@ class ForgotPasswordView(APIView):
         # account exists for the given email address.
         return Response(
             {"message": "If an account with that email exists, a password reset link has been sent."},
+            status=status.HTTP_200_OK,
+        )
+
+
+class ContactMessageView(APIView):
+    """Backs the public Contact page. Requires auth deliberately: the sender
+    identity (name/email) always comes from request.user, never from
+    client-supplied fields, so the recipient can trust who a message is
+    actually from and reply straight to that address."""
+
+    permission_classes = [IsAuthenticated]
+
+    def post(self, request):
+        serializer = ContactMessageSerializer(data=request.data)
+        serializer.is_valid(raise_exception=True)
+        subject = serializer.validated_data["subject"]
+        message = serializer.validated_data["message"]
+
+        user = request.user
+        sender_name = f"{user.first_name} {user.last_name}".strip() or user.username
+
+        # EmailMessage, not send_mail(): send_mail() has no reply_to param,
+        # and we want replies from CONTACT_EMAIL to go straight to the
+        # signed-in sender rather than the site's own From address.
+        EmailMessage(
+            subject=f"[SkillBridge Contact] {subject}",
+            body=f"From: {sender_name} <{user.email}>\n\n{message}",
+            from_email=settings.DEFAULT_FROM_EMAIL,
+            to=[settings.CONTACT_EMAIL],
+            reply_to=[user.email],
+        ).send(fail_silently=False)
+
+        return Response(
+            {"message": "Your message has been sent."},
             status=status.HTTP_200_OK,
         )
 

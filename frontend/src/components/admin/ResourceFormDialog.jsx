@@ -1,30 +1,30 @@
 "use client";
 
 import { useState } from "react";
-import Alert from "@mui/material/Alert";
-import Button from "@mui/material/Button";
-import Dialog from "@mui/material/Dialog";
-import DialogActions from "@mui/material/DialogActions";
-import DialogContent from "@mui/material/DialogContent";
-import DialogTitle from "@mui/material/DialogTitle";
-import FormControlLabel from "@mui/material/FormControlLabel";
-import Grid from "@mui/material/Grid";
-import IconButton from "@mui/material/IconButton";
-import MenuItem from "@mui/material/MenuItem";
-import Stack from "@mui/material/Stack";
-import Switch from "@mui/material/Switch";
-import TextField from "@mui/material/TextField";
-import Typography from "@mui/material/Typography";
-import useMediaQuery from "@mui/material/useMediaQuery";
-import { useTheme } from "@mui/material/styles";
-import CloseRoundedIcon from "@mui/icons-material/CloseRounded";
+import { Alert, AlertDescription } from "@/components/ui/alert";
+import { Button, buttonVariants } from "@/components/ui/button";
+import {
+  Dialog,
+  DialogContent,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Switch } from "@/components/ui/switch";
+import { Textarea } from "@/components/ui/textarea";
+import { cn } from "@/lib/utils";
 import { hasFileField } from "@/lib/adminResources";
+
+const NONE_VALUE = "__none__";
 
 // Wide fields take the full row; short ones (text/number/select/boolean)
 // pair up two-per-row on sm+ so multi-field resources like Lesson (9
 // fields) don't turn into one long single-column scroll.
-function fieldSpan(field) {
-  return field.type === "textarea" || field.type === "file" ? 12 : 6;
+function isWideField(field) {
+  return field.type === "textarea" || field.type === "file";
 }
 
 function toTitleCase(value) {
@@ -96,6 +96,14 @@ function buildPayload(resource, values, sendableBooleans) {
   return { body, multipart };
 }
 
+function FieldWrap({ field, children }) {
+  return (
+    <div className={cn("flex flex-col gap-1.5", isWideField(field) && "sm:col-span-2")}>
+      {children}
+    </div>
+  );
+}
+
 /**
  * Holds the actual form state. Mounted fresh (via a `key` on the parent)
  * every time the dialog opens for a different row/mode, so initial state
@@ -134,72 +142,65 @@ function ResourceForm({ mode, resource, row, fkOptions, onClose, onSubmit }) {
   }
 
   return (
-    <form onSubmit={handleSubmit}>
-      <DialogTitle sx={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-        {mode === "edit" ? `Edit ${resource.singular}` : `New ${resource.singular}`}
-        <IconButton size="small" onClick={onClose} disabled={submitting}>
-          <CloseRoundedIcon fontSize="small" />
-        </IconButton>
-      </DialogTitle>
+    <form onSubmit={handleSubmit} className="flex min-h-0 flex-1 flex-col">
+      <DialogHeader className="border-b p-4 pr-11">
+        <DialogTitle>{mode === "edit" ? `Edit ${resource.singular}` : `New ${resource.singular}`}</DialogTitle>
+      </DialogHeader>
 
-      <DialogContent dividers>
-        <Grid container spacing={2.5} sx={{ pt: 0.5 }}>
-          {error && (
-            <Grid size={{ xs: 12 }}>
-              <Alert severity="error">{error}</Alert>
-            </Grid>
-          )}
+      <div className="min-h-0 flex-1 overflow-y-auto p-4">
+        {error && (
+          <Alert variant="destructive" className="mb-4">
+            <AlertDescription>{error}</AlertDescription>
+          </Alert>
+        )}
 
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           {resource.fields.map((field) => {
             const value = values[field.name] ?? "";
+            const inputId = `${resource.key}-${field.name}`;
 
             if (field.type === "boolean") {
               const unknown = mode === "edit" && !sendableBooleans.has(field.name);
               return (
-                <Grid key={field.name} size={{ xs: 12, sm: fieldSpan(field) }}>
-                  <Stack spacing={0.25}>
-                    <FormControlLabel
-                      control={
-                        <Switch
-                          checked={Boolean(value)}
-                          onChange={(e) => setBooleanField(field.name, e.target.checked)}
-                        />
-                      }
-                      label={field.label}
+                <FieldWrap key={field.name} field={field}>
+                  <div className="flex items-center gap-2.5">
+                    <Switch
+                      id={inputId}
+                      checked={Boolean(value)}
+                      onCheckedChange={(checked) => setBooleanField(field.name, checked)}
                     />
-                    {unknown && (
-                      <Typography variant="caption" color="text.secondary" sx={{ pl: 1.5 }}>
-                        Current value isn&apos;t returned by the API -- toggle to set it explicitly.
-                      </Typography>
-                    )}
-                  </Stack>
-                </Grid>
+                    <Label htmlFor={inputId}>{field.label}</Label>
+                  </div>
+                  {unknown && (
+                    <p className="pl-0.5 text-xs text-muted-foreground">
+                      Current value isn&apos;t returned by the API -- toggle to set it explicitly.
+                    </p>
+                  )}
+                </FieldWrap>
               );
             }
 
             if (field.type === "file") {
               const existing = mode === "edit" ? row?.[field.name] : null;
               return (
-                <Grid key={field.name} size={{ xs: 12, sm: fieldSpan(field) }}>
-                  <Stack spacing={0.5}>
-                    <Typography variant="caption" color="text.secondary">
-                      {field.label}
-                    </Typography>
-                    <Button variant="outlined" component="label" size="small" sx={{ alignSelf: "flex-start" }}>
-                      {values[field.name]?.name || "Choose file"}
-                      <input
-                        type="file"
-                        hidden
-                        onChange={(e) => setField(field.name, e.target.files?.[0] ?? null)}
-                      />
-                    </Button>
-                    {existing && !values[field.name] && (
-                      <Typography variant="caption" color="text.secondary">
-                        Current: {String(existing).split("/").pop()}
-                      </Typography>
-                    )}
-                  </Stack>
-                </Grid>
+                <FieldWrap key={field.name} field={field}>
+                  <Label>{field.label}</Label>
+                  <label
+                    className={cn(buttonVariants({ variant: "outline", size: "sm" }), "w-fit cursor-pointer")}
+                  >
+                    {values[field.name]?.name || "Choose file"}
+                    <input
+                      type="file"
+                      className="hidden"
+                      onChange={(e) => setField(field.name, e.target.files?.[0] ?? null)}
+                    />
+                  </label>
+                  {existing && !values[field.name] && (
+                    <p className="text-xs text-muted-foreground">
+                      Current: {String(existing).split("/").pop()}
+                    </p>
+                  )}
+                </FieldWrap>
               );
             }
 
@@ -207,59 +208,88 @@ function ResourceForm({ mode, resource, row, fkOptions, onClose, onSubmit }) {
               const options = field.fk
                 ? fkOptions[field.fk] || []
                 : (field.choices || []).map((c) => ({ value: c, label: toTitleCase(c) }));
+              const selectValue = value === "" ? NONE_VALUE : String(value);
+              // Base UI's <Select> only shows a friendly label in the
+              // trigger when it's given this value->label map -- without
+              // it, <SelectValue> falls back to rendering the raw value.
+              const selectItems = [
+                { value: NONE_VALUE, label: field.required ? "Select…" : "None" },
+                ...options.map((opt) => ({ value: String(opt.value), label: opt.label })),
+              ];
+
               return (
-                <Grid key={field.name} size={{ xs: 12, sm: fieldSpan(field) }}>
-                  <TextField
-                    select
-                    label={field.label}
-                    value={value}
-                    required={field.required}
-                    helperText={field.helperText}
-                    onChange={(e) => setField(field.name, e.target.value)}
-                    fullWidth
+                <FieldWrap key={field.name} field={field}>
+                  <Label htmlFor={inputId}>
+                    {field.label}
+                    {field.required && <span className="text-destructive">*</span>}
+                  </Label>
+                  <Select
+                    items={selectItems}
+                    value={selectValue}
+                    onValueChange={(v) => {
+                      if (v === NONE_VALUE) return setField(field.name, "");
+                      setField(field.name, field.fk ? Number(v) : v);
+                    }}
                   >
-                    <MenuItem value="">
-                      <em>{field.required ? "Select…" : "None"}</em>
-                    </MenuItem>
-                    {options.map((opt) => (
-                      <MenuItem key={opt.value} value={opt.value}>
-                        {opt.label}
-                      </MenuItem>
-                    ))}
-                  </TextField>
-                </Grid>
+                    <SelectTrigger id={inputId} className="w-full">
+                      <SelectValue placeholder={field.required ? "Select…" : "None"} />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value={NONE_VALUE}>
+                        <span className="text-muted-foreground">{field.required ? "Select…" : "None"}</span>
+                      </SelectItem>
+                      {options.map((opt) => (
+                        <SelectItem key={opt.value} value={String(opt.value)}>
+                          {opt.label}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                  {field.helperText && <p className="text-xs text-muted-foreground">{field.helperText}</p>}
+                </FieldWrap>
               );
             }
 
             const typeMap = { number: "number", url: "url", email: "email" };
             return (
-              <Grid key={field.name} size={{ xs: 12, sm: fieldSpan(field) }}>
-                <TextField
-                  label={field.label}
-                  type={typeMap[field.type] || "text"}
-                  value={value}
-                  required={field.required}
-                  helperText={field.helperText}
-                  onChange={(e) => setField(field.name, e.target.value)}
-                  multiline={field.type === "textarea"}
-                  minRows={field.type === "textarea" ? 3 : undefined}
-                  fullWidth
-                  slotProps={field.type === "number" ? { htmlInput: { step: "any" } } : undefined}
-                />
-              </Grid>
+              <FieldWrap key={field.name} field={field}>
+                <Label htmlFor={inputId}>
+                  {field.label}
+                  {field.required && <span className="text-destructive">*</span>}
+                </Label>
+                {field.type === "textarea" ? (
+                  <Textarea
+                    id={inputId}
+                    value={value}
+                    required={field.required}
+                    onChange={(e) => setField(field.name, e.target.value)}
+                    className="min-h-24"
+                  />
+                ) : (
+                  <Input
+                    id={inputId}
+                    type={typeMap[field.type] || "text"}
+                    value={value}
+                    required={field.required}
+                    step={field.type === "number" ? "any" : undefined}
+                    onChange={(e) => setField(field.name, e.target.value)}
+                  />
+                )}
+                {field.helperText && <p className="text-xs text-muted-foreground">{field.helperText}</p>}
+              </FieldWrap>
             );
           })}
-        </Grid>
-      </DialogContent>
+        </div>
+      </div>
 
-      <DialogActions sx={{ px: 3, py: 2 }}>
-        <Button onClick={onClose} disabled={submitting}>
+      <DialogFooter>
+        <Button type="button" variant="outline" onClick={onClose} disabled={submitting}>
           Cancel
         </Button>
-        <Button type="submit" variant="contained" disabled={submitting}>
+        <Button type="submit" disabled={submitting}>
           {submitting ? "Saving…" : mode === "edit" ? "Save changes" : "Create"}
         </Button>
-      </DialogActions>
+      </DialogFooter>
     </form>
   );
 }
@@ -277,22 +307,22 @@ export default function ResourceFormDialog({
   // re-initializes its state from scratch) every time the dialog is opened,
   // rather than syncing props into state via an effect.
   const formKey = `${resource.key}-${mode}-${row ? resource.rowKey(row) : "new"}`;
-  const theme = useTheme();
-  const fullScreen = useMediaQuery(theme.breakpoints.down("sm"));
 
   return (
-    <Dialog open={open} onClose={onClose} maxWidth="sm" fullWidth fullScreen={fullScreen}>
-      {open && (
-        <ResourceForm
-          key={formKey}
-          mode={mode}
-          resource={resource}
-          row={row}
-          fkOptions={fkOptions}
-          onClose={onClose}
-          onSubmit={onSubmit}
-        />
-      )}
+    <Dialog open={open} onOpenChange={(next) => !next && onClose()}>
+      <DialogContent className="flex max-h-[85vh] flex-col gap-0 p-0 sm:max-w-xl">
+        {open && (
+          <ResourceForm
+            key={formKey}
+            mode={mode}
+            resource={resource}
+            row={row}
+            fkOptions={fkOptions}
+            onClose={onClose}
+            onSubmit={onSubmit}
+          />
+        )}
+      </DialogContent>
     </Dialog>
   );
 }

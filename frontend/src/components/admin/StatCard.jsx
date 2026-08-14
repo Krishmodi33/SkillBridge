@@ -1,38 +1,32 @@
-"use client";
+import { Card } from "@/components/ui/card";
+import { cn } from "@/lib/utils";
 
-import Card from "@mui/material/Card";
-import Stack from "@mui/material/Stack";
-import Box from "@mui/material/Box";
-import Typography from "@mui/material/Typography";
+const COLOR_STYLES = {
+  primary: "bg-primary/10 text-primary",
+  secondary: "bg-violet-500/10 text-violet-600 dark:text-violet-400",
+  info: "bg-sky-500/10 text-sky-600 dark:text-sky-400",
+  success: "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400",
+  warning: "bg-amber-500/10 text-amber-600 dark:text-amber-400",
+  error: "bg-destructive/10 text-destructive",
+};
 
 export default function StatCard({ title, value, icon: Icon, color = "primary" }) {
   return (
-    <Card sx={{ p: { xs: 2, sm: 3 }, height: "100%" }}>
-      <Stack direction="row" spacing={{ xs: 1.5, sm: 2 }} sx={{ alignItems: "center" }}>
-        <Box
-          sx={{
-            width: { xs: 40, sm: 48 },
-            height: { xs: 40, sm: 48 },
-            borderRadius: "12px",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            bgcolor: `${color}.lighter`,
-            color: `${color}.dark`,
-            flexShrink: 0,
-          }}
+    <Card className="h-full p-4 sm:p-5">
+      <div className="flex items-center gap-3 sm:gap-4">
+        <div
+          className={cn(
+            "flex size-10 shrink-0 items-center justify-center rounded-xl sm:size-12",
+            COLOR_STYLES[color] ?? COLOR_STYLES.primary
+          )}
         >
-          <Icon fontSize="small" />
-        </Box>
-        <Box sx={{ minWidth: 0 }}>
-          <Typography variant="h5" sx={{ typography: { xs: "h5", sm: "h4" } }} noWrap>
-            {value}
-          </Typography>
-          <Typography variant="body2" color="text.secondary" noWrap>
-            {title}
-          </Typography>
-        </Box>
-      </Stack>
+          <Icon className="size-5" />
+        </div>
+        <div className="min-w-0">
+          <p className="truncate text-lg font-semibold text-foreground sm:text-xl">{value}</p>
+          <p className="truncate text-sm text-muted-foreground">{title}</p>
+        </div>
+      </div>
     </Card>
   );
 }

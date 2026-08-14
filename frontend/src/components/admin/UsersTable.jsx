@@ -1,19 +1,11 @@
 "use client";
 
-import { useRouter } from "next/navigation";
-import Avatar from "@mui/material/Avatar";
-import Box from "@mui/material/Box";
-import Card from "@mui/material/Card";
-import Chip from "@mui/material/Chip";
-import Pagination from "@mui/material/Pagination";
-import Stack from "@mui/material/Stack";
-import Table from "@mui/material/Table";
-import TableBody from "@mui/material/TableBody";
-import TableCell from "@mui/material/TableCell";
-import TableContainer from "@mui/material/TableContainer";
-import TableHead from "@mui/material/TableHead";
-import TableRow from "@mui/material/TableRow";
-import Typography from "@mui/material/Typography";
+import { Avatar, AvatarFallback } from "@/components/ui/avatar";
+import { Card } from "@/components/ui/card";
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import ResourceHeader from "./ResourceHeader";
+import ResourcePagination from "./ResourcePagination";
+import StatusBadge from "./StatusBadge";
 
 function formatDate(value) {
   if (!value) return "—";
@@ -30,103 +22,74 @@ function fullName(row) {
 }
 
 export default function UsersTable({ rows, count, page, pageSize }) {
-  const router = useRouter();
   const pageCount = Math.max(1, Math.ceil(count / pageSize));
 
   return (
-    <Box>
-      <Stack direction="row" spacing={1} sx={{ alignItems: "baseline", mb: 0.5 }}>
-        <Typography variant="h4">Users</Typography>
-        <Typography variant="body2" color="text.secondary">
-          {count} total
-        </Typography>
-      </Stack>
-      <Typography variant="body2" color="text.secondary" sx={{ mb: 4 }}>
-        Live from /api/accounts/users/ -- everyone who has signed up on the website.
-      </Typography>
+    <div>
+      <ResourceHeader
+        title="Users"
+        count={count}
+        description="Live from /api/accounts/users/ -- everyone who has signed up on the website."
+      />
 
-      <Card>
-        <TableContainer>
-          <Table>
-            <TableHead>
+      <Card className="py-0">
+        <Table>
+          <TableHeader>
+            <TableRow>
+              <TableHead className="pl-4">User</TableHead>
+              <TableHead>Name</TableHead>
+              <TableHead>Contact</TableHead>
+              <TableHead>Role</TableHead>
+              <TableHead>Status</TableHead>
+              <TableHead className="pr-4 text-right">Joined</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
+            {rows.length === 0 && (
               <TableRow>
-                <TableCell>User</TableCell>
-                <TableCell>Name</TableCell>
-                <TableCell>Contact</TableCell>
-                <TableCell>Role</TableCell>
-                <TableCell>Status</TableCell>
-                <TableCell align="right">Joined</TableCell>
+                <TableCell colSpan={6} className="py-8 text-center whitespace-normal text-muted-foreground">
+                  No users have signed up yet.
+                </TableCell>
               </TableRow>
-            </TableHead>
-            <TableBody>
-              {rows.length === 0 && (
-                <TableRow>
-                  <TableCell colSpan={6}>
-                    <Typography variant="body2" color="text.secondary" sx={{ py: 3 }}>
-                      No users have signed up yet.
-                    </Typography>
-                  </TableCell>
-                </TableRow>
-              )}
-              {rows.map((row) => (
-                <TableRow key={row.id} hover>
-                  <TableCell>
-                    <Stack direction="row" spacing={1.5} sx={{ alignItems: "center" }}>
-                      <Avatar
-                        sx={{
-                          width: 32,
-                          height: 32,
-                          fontSize: 12,
-                          bgcolor: "grey.300",
-                          color: "grey.800",
-                        }}
-                      >
+            )}
+            {rows.map((row) => (
+              <TableRow key={row.id}>
+                <TableCell className="pl-4">
+                  <div className="flex items-center gap-2.5">
+                    <Avatar size="sm">
+                      <AvatarFallback className="text-xs">
                         {(row.username || "?").slice(0, 2).toUpperCase()}
-                      </Avatar>
-                      <Box sx={{ minWidth: 0 }}>
-                        <Typography variant="body2" fontWeight={600} noWrap>
-                          {row.username}
-                        </Typography>
-                        <Typography variant="caption" color="text.secondary" noWrap>
-                          {row.email}
-                        </Typography>
-                      </Box>
-                    </Stack>
-                  </TableCell>
-                  <TableCell>{fullName(row)}</TableCell>
-                  <TableCell>{row.contact || "—"}</TableCell>
-                  <TableCell>
-                    <Chip
-                      size="small"
-                      label={row.is_superuser ? "Admin" : row.is_staff ? "Staff" : "Student"}
-                      color={row.is_superuser ? "secondary" : "default"}
-                    />
-                  </TableCell>
-                  <TableCell>
-                    <Chip
-                      size="small"
-                      label={row.is_active ? "Active" : "Inactive"}
-                      color={row.is_active ? "success" : "default"}
-                    />
-                  </TableCell>
-                  <TableCell align="right">{formatDate(row.date_joined)}</TableCell>
-                </TableRow>
-              ))}
-            </TableBody>
-          </Table>
-        </TableContainer>
+                      </AvatarFallback>
+                    </Avatar>
+                    <div className="min-w-0">
+                      <p className="max-w-40 truncate text-sm font-medium text-foreground">{row.username}</p>
+                      <p className="truncate text-xs text-muted-foreground">{row.email}</p>
+                    </div>
+                  </div>
+                </TableCell>
+                <TableCell>{fullName(row)}</TableCell>
+                <TableCell>{row.contact || "—"}</TableCell>
+                <TableCell>
+                  <StatusBadge
+                    label={row.is_superuser ? "Admin" : row.is_staff ? "Staff" : "Student"}
+                    tone={row.is_superuser ? "secondary" : "neutral"}
+                  />
+                </TableCell>
+                <TableCell>
+                  <StatusBadge label={row.is_active ? "Active" : "Inactive"} tone={row.is_active ? "success" : "neutral"} />
+                </TableCell>
+                <TableCell className="pr-4 text-right">{formatDate(row.date_joined)}</TableCell>
+              </TableRow>
+            ))}
+          </TableBody>
+        </Table>
 
         {pageCount > 1 && (
-          <Stack direction="row" sx={{ justifyContent: "flex-end", p: 2 }}>
-            <Pagination
-              page={page}
-              count={pageCount}
-              color="primary"
-              onChange={(_, value) => router.push(`/admin/users?page=${value}`)}
-            />
-          </Stack>
+          <div className="border-t p-3">
+            <ResourcePagination page={page} pageCount={pageCount} basePath="/admin/users" />
+          </div>
         )}
       </Card>
-    </Box>
+    </div>
   );
 }

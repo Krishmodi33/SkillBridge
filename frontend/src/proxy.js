@@ -66,7 +66,7 @@ export async function proxy(request) {
     refreshedAccess ?? (isExpiredOrMissing(access) ? null : access);
 
   if (!effectiveAccess) {
-    const loginUrl = new URL("/login", request.url);
+    const loginUrl = new URL("/sign-in", request.url);
     loginUrl.searchParams.set("next", pathname);
     const res = NextResponse.redirect(loginUrl);
     res.cookies.delete(COOKIES.access);

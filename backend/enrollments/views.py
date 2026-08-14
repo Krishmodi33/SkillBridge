@@ -66,7 +66,7 @@ class EnrollmentViewSet(ModelViewSet):
                 {
                     "message": "Enrolled successfully.",
                     "requires_payment": False,
-                    "enrollment": EnrollmentSerializer(enrollment).data,
+                    "enrollment": EnrollmentSerializer(enrollment, context={"request": request}).data,
                 },
                 status=status.HTTP_201_CREATED,
             )
@@ -76,7 +76,7 @@ class EnrollmentViewSet(ModelViewSet):
                 "message": "Enrollment created. Complete payment to activate.",
                 "requires_payment": True,
                 "amount": str(course.effective_price),
-                "enrollment": EnrollmentSerializer(enrollment).data,
+                "enrollment": EnrollmentSerializer(enrollment, context={"request": request}).data,
             },
             status=status.HTTP_201_CREATED,
         )
@@ -85,7 +85,10 @@ class EnrollmentViewSet(ModelViewSet):
     def my_enrollments(self, request):
         qs = self.get_queryset().filter(user=request.user)
         page = self.paginate_queryset(qs)
-        serializer = EnrollmentSerializer(page or qs, many=True)
+        # get_serializer (not EnrollmentSerializer(...) directly) so the
+        # request lands in context -- course_thumbnail is an ImageField and
+        # renders as a relative path without it, which the frontend can't load.
+        serializer = self.get_serializer(page or qs, many=True)
         return (
             self.get_paginated_response(serializer.data)
             if page is not None
@@ -165,4 +168,4 @@ class EnrollmentViewSet(ModelViewSet):
             enrollment.enrolled_at = timezone.now()
         enrollment.save()
 
-        return Response(EnrollmentSerializer(enrollment).data)
+        return Response(EnrollmentSerializer(enrollment, context={"request": request}).data)

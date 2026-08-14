@@ -1,34 +1,36 @@
-import SpaceDashboardRoundedIcon from "@mui/icons-material/SpaceDashboardRounded";
-import CategoryRoundedIcon from "@mui/icons-material/CategoryRounded";
-import MenuBookRoundedIcon from "@mui/icons-material/MenuBookRounded";
-import SchoolRoundedIcon from "@mui/icons-material/SchoolRounded";
-import ViewListRoundedIcon from "@mui/icons-material/ViewListRounded";
-import PlayLessonRoundedIcon from "@mui/icons-material/PlayLessonRounded";
-import AssignmentIndRoundedIcon from "@mui/icons-material/AssignmentIndRounded";
-import PaymentsRoundedIcon from "@mui/icons-material/PaymentsRounded";
-import GroupRoundedIcon from "@mui/icons-material/GroupRounded";
+import {
+  LayoutDashboard,
+  Tags,
+  BookOpen,
+  GraduationCap,
+  ListTree,
+  PlayCircle,
+  ClipboardList,
+  CreditCard,
+  Users,
+} from "lucide-react";
 
 export const navSections = [
   {
     subheader: "Overview",
-    items: [{ title: "Dashboard", href: "/admin", icon: SpaceDashboardRoundedIcon }],
+    items: [{ title: "Dashboard", href: "/admin", icon: LayoutDashboard }],
   },
   {
     subheader: "Catalog",
     items: [
-      { title: "Categories", href: "/admin/categories", icon: CategoryRoundedIcon },
-      { title: "Courses", href: "/admin/courses", icon: MenuBookRoundedIcon },
-      { title: "Instructors", href: "/admin/instructors", icon: SchoolRoundedIcon },
-      { title: "Sections", href: "/admin/sections", icon: ViewListRoundedIcon },
-      { title: "Lessons", href: "/admin/lessons", icon: PlayLessonRoundedIcon },
+      { title: "Categories", href: "/admin/categories", icon: Tags },
+      { title: "Courses", href: "/admin/courses", icon: BookOpen },
+      { title: "Instructors", href: "/admin/instructors", icon: GraduationCap },
+      { title: "Sections", href: "/admin/sections", icon: ListTree },
+      { title: "Lessons", href: "/admin/lessons", icon: PlayCircle },
     ],
   },
   {
     subheader: "Students",
     items: [
-      { title: "Users", href: "/admin/users", icon: GroupRoundedIcon },
-      { title: "Enrollments", href: "/admin/enrollments", icon: AssignmentIndRoundedIcon },
-      { title: "Payments", href: "/admin/payments", icon: PaymentsRoundedIcon },
+      { title: "Users", href: "/admin/users", icon: Users },
+      { title: "Enrollments", href: "/admin/enrollments", icon: ClipboardList },
+      { title: "Payments", href: "/admin/payments", icon: CreditCard },
     ],
   },
 ];

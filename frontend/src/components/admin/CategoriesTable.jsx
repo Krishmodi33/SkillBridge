@@ -1,117 +1,77 @@
 "use client";
 
-import { useRouter } from "next/navigation";
-import Box from "@mui/material/Box";
-import Button from "@mui/material/Button";
-import Card from "@mui/material/Card";
-import Chip from "@mui/material/Chip";
-import Pagination from "@mui/material/Pagination";
-import Stack from "@mui/material/Stack";
-import Table from "@mui/material/Table";
-import TableBody from "@mui/material/TableBody";
-import TableCell from "@mui/material/TableCell";
-import TableContainer from "@mui/material/TableContainer";
-import TableHead from "@mui/material/TableHead";
-import TableRow from "@mui/material/TableRow";
-import Typography from "@mui/material/Typography";
-import AddRoundedIcon from "@mui/icons-material/AddRounded";
+import { Card } from "@/components/ui/card";
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { RESOURCES } from "@/lib/adminResources";
-import ResourceFormDialog from "./ResourceFormDialog";
 import DeleteConfirmDialog from "./DeleteConfirmDialog";
-import CrudSnackbar from "./CrudSnackbar";
+import ResourceFormDialog from "./ResourceFormDialog";
+import ResourceHeader from "./ResourceHeader";
+import ResourcePagination from "./ResourcePagination";
 import RowActions from "./RowActions";
+import StatusBadge from "./StatusBadge";
 import { useResourceCrud } from "./useResourceCrud";
 
 const resource = RESOURCES.categories;
 
 export default function CategoriesTable({ rows, count, page, pageSize }) {
-  const router = useRouter();
   const pageCount = Math.max(1, Math.ceil(count / pageSize));
   const crud = useResourceCrud(resource);
 
   return (
-    <Box>
-      <Stack direction="row" sx={{ alignItems: "baseline", justifyContent: "space-between", mb: 0.5 }}>
-        <Stack direction="row" spacing={1} sx={{ alignItems: "baseline" }}>
-          <Typography variant="h4">Categories</Typography>
-          <Typography variant="body2" color="text.secondary">
-            {count} total
-          </Typography>
-        </Stack>
-        <Button variant="contained" startIcon={<AddRoundedIcon />} onClick={crud.openCreate}>
-          New category
-        </Button>
-      </Stack>
-      <Typography variant="body2" color="text.secondary" sx={{ mb: 4 }}>
-        Live from /api/catalog/categories/.
-      </Typography>
+    <div>
+      <ResourceHeader
+        title="Categories"
+        count={count}
+        description="Live from /api/catalog/categories/."
+        actionLabel="New category"
+        onAction={crud.openCreate}
+      />
 
-      <Card>
-        <TableContainer>
-          <Table>
-            <TableHead>
+      <Card className="py-0">
+        <Table>
+          <TableHeader>
+            <TableRow>
+              <TableHead className="pl-4">Name</TableHead>
+              <TableHead>Slug</TableHead>
+              <TableHead>Icon</TableHead>
+              <TableHead>Status</TableHead>
+              <TableHead className="text-right">Courses</TableHead>
+              <TableHead className="pr-4 text-right">Actions</TableHead>
+            </TableRow>
+          </TableHeader>
+          <TableBody>
+            {rows.length === 0 && (
               <TableRow>
-                <TableCell>Name</TableCell>
-                <TableCell>Slug</TableCell>
-                <TableCell>Icon</TableCell>
-                <TableCell>Status</TableCell>
-                <TableCell align="right">Courses</TableCell>
-                <TableCell align="right">Actions</TableCell>
+                <TableCell colSpan={6} className="py-8 text-center whitespace-normal text-muted-foreground">
+                  No categories yet.
+                </TableCell>
               </TableRow>
-            </TableHead>
-            <TableBody>
-              {rows.length === 0 && (
-                <TableRow>
-                  <TableCell colSpan={6}>
-                    <Typography variant="body2" color="text.secondary" sx={{ py: 3 }}>
-                      No categories yet.
-                    </Typography>
-                  </TableCell>
-                </TableRow>
-              )}
-              {rows.map((cat) => (
-                <TableRow key={cat.id} hover>
-                  <TableCell>
-                    <Typography variant="body2" fontWeight={600}>
-                      {cat.name}
-                    </Typography>
-                  </TableCell>
-                  <TableCell>
-                    <Typography variant="body2" color="text.secondary">
-                      {cat.slug}
-                    </Typography>
-                  </TableCell>
-                  <TableCell>{cat.icon || "—"}</TableCell>
-                  <TableCell>
-                    <Chip
-                      size="small"
-                      label={cat.is_active ? "Active" : "Inactive"}
-                      color={cat.is_active ? "success" : "default"}
-                    />
-                  </TableCell>
-                  <TableCell align="right">{cat.course_count}</TableCell>
-                  <TableCell align="right">
-                    <RowActions
-                      onEdit={() => crud.openEdit(cat)}
-                      onDelete={() => crud.setDeletingRow(cat)}
-                      loading={crud.loadingRowKey === cat.slug}
-                    />
-                  </TableCell>
-                </TableRow>
-              ))}
-            </TableBody>
-          </Table>
-        </TableContainer>
+            )}
+            {rows.map((cat) => (
+              <TableRow key={cat.id}>
+                <TableCell className="pl-4 font-medium text-foreground">{cat.name}</TableCell>
+                <TableCell className="text-muted-foreground">{cat.slug}</TableCell>
+                <TableCell>{cat.icon || "—"}</TableCell>
+                <TableCell>
+                  <StatusBadge label={cat.is_active ? "Active" : "Inactive"} tone={cat.is_active ? "success" : "neutral"} />
+                </TableCell>
+                <TableCell className="text-right">{cat.course_count}</TableCell>
+                <TableCell className="pr-4 text-right">
+                  <RowActions
+                    onEdit={() => crud.openEdit(cat)}
+                    onDelete={() => crud.setDeletingRow(cat)}
+                    loading={crud.loadingRowKey === cat.slug}
+                  />
+                </TableCell>
+              </TableRow>
+            ))}
+          </TableBody>
+        </Table>
 
         {pageCount > 1 && (
-          <Stack direction="row" sx={{ justifyContent: "flex-end", p: 2 }}>
-            <Pagination
-              page={page}
-              count={pageCount}
-              color="primary"
-              onChange={(_, value) => router.push(`/admin/categories?page=${value}`)}
-            />
-          </Stack>
+          <div className="border-t p-3">
+            <ResourcePagination page={page} pageCount={pageCount} basePath="/admin/categories" />
+          </div>
         )}
       </Card>
 
@@ -130,7 +90,6 @@ export default function CategoriesTable({ rows, count, page, pageSize }) {
         onCancel={() => crud.setDeletingRow(null)}
         onConfirm={crud.confirmDelete}
       />
-      <CrudSnackbar snackbar={crud.snackbar} onClose={() => crud.setSnackbar(null)} />
-    </Box>
+    </div>
   );
 }
