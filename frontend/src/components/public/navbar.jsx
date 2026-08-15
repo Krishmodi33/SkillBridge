@@ -19,6 +19,7 @@ import { Separator } from "@/components/ui/separator";
 import { Sheet, SheetClose, SheetContent, SheetTitle } from "@/components/ui/sheet";
 import { useCart } from "./cart-provider";
 import SearchDialog from "./search-dialog";
+import ThemeToggle from "./theme-toggle";
 
 const NAV_LINKS = [
   { href: "/", label: "Home" },
@@ -132,6 +133,8 @@ export default function Navbar({ user }) {
           <Button variant="ghost" size="icon" onClick={() => setSearchOpen(true)} className="sm:hidden" aria-label="Search">
             <Search className="size-4" />
           </Button>
+
+          <ThemeToggle />
 
           {showCart && <CartButton />}
 

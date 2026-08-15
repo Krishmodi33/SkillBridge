@@ -11,10 +11,10 @@ export async function POST(request) {
     return NextResponse.json({ error: "Invalid request body." }, { status: 400 });
   }
 
-  const { username, email, password, password2, first_name, last_name } = body ?? {};
-  if (!username || !email || !password || !password2) {
+  const { username, email, password, password2, first_name, last_name, otp } = body ?? {};
+  if (!username || !email || !password || !password2 || !otp) {
     return NextResponse.json(
-      { error: "Username, email and password are required." },
+      { error: "Username, email, password and verification code are required." },
       { status: 400 }
     );
   }
@@ -24,7 +24,7 @@ export async function POST(request) {
     registerRes = await fetch(`${API_URL}/api/accounts/register/`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ username, email, password, password2, first_name, last_name }),
+      body: JSON.stringify({ username, email, password, password2, first_name, last_name, otp }),
     });
   } catch {
     return NextResponse.json(

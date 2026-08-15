@@ -8,7 +8,7 @@ from unfold.forms import (
     UserCreationForm,
 )
 
-from .models import User
+from .models import EmailOTP, User
 
 # Django registers Group with a plain ModelAdmin, so without this it renders
 # unstyled among your themed pages.
@@ -54,3 +54,19 @@ class UserAdmin(BaseUserAdmin, ModelAdmin):
     add_fieldsets = BaseUserAdmin.add_fieldsets + (
         ("SkillBridge profile", {"fields": ("email", "age", "gender", "contact")}),
     )
+
+
+@admin.register(EmailOTP)
+class EmailOTPAdmin(ModelAdmin):
+    """Read-only, for support/debugging a "my code never arrived" report --
+    never exposes the code itself, just its hash, so this can't be used to
+    sign up as someone else."""
+
+    list_display = ["email", "purpose", "attempts", "is_used", "created_at", "expires_at"]
+    list_filter = ["purpose", "is_used"]
+    search_fields = ["email"]
+    ordering = ["-created_at"]
+    readonly_fields = [f.name for f in EmailOTP._meta.fields]
+
+    def has_add_permission(self, request):
+        return False

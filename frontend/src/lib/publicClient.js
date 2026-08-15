@@ -1,8 +1,8 @@
 "use client";
 
-// Client-side counterpart to lib/publicApi.js, parallel to how
-// lib/adminClient.js relates to lib/adminApi.js: Client Components can't
-// hold the httpOnly bearer token, so they call this same-origin proxy
+// Client-side counterpart to lib/publicApi.js, parallel to how the admin
+// app's lib/adminClient.js relates to its lib/adminApi.js: Client Components
+// can't hold the httpOnly bearer token, so they call this same-origin proxy
 // (src/app/api/public-data/[...path]/route.js) instead, which attaches it
 // server-side when the visitor is signed in.
 

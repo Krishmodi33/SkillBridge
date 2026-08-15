@@ -1,7 +1,12 @@
+import logging
+
 from django.apps import apps
 from django.conf import settings
+from django.core.mail import send_mail
 from django.db import models
 from django.utils import timezone
+
+logger = logging.getLogger(__name__)
 
 
 class Enrollment(models.Model):
@@ -55,6 +60,42 @@ class Enrollment(models.Model):
         self.status = self.Status.ACTIVE
         self.enrolled_at = timezone.now()
         self.save(update_fields=["status", "enrolled_at"])
+        self._send_enrollment_email()
+
+    def _send_enrollment_email(self):
+        """Best-effort confirmation email -- covers both paths that call
+        activate(): a free course enrolling immediately, and a paid one
+        after Payment.mark_success(). Never lets an SMTP hiccup fail the
+        enrollment/payment transaction that called us."""
+        if not self.user.email:
+            return
+
+        paid_line = ""
+        payment = getattr(self, "payment", None)
+        if payment is not None and payment.status == payment.Status.SUCCESS:
+            paid_line = f" Your payment of {payment.currency} {payment.amount} has been confirmed."
+
+        greeting = self.user.first_name or self.user.username
+        course_url = f"{settings.FRONTEND_URL}/courses/{self.course.slug}"
+
+        try:
+            send_mail(
+                subject=f"You're enrolled in {self.course.title}",
+                message=(
+                    f"Hi {greeting},\n\n"
+                    f'You\'re officially enrolled in "{self.course.title}".{paid_line}\n\n'
+                    f"Start learning any time: {course_url}\n\n"
+                    "— SkillBridge"
+                ),
+                from_email=settings.DEFAULT_FROM_EMAIL,
+                recipient_list=[self.user.email],
+                fail_silently=False,
+            )
+        except Exception:
+            # A dead SMTP connection must not roll back a payment/enrollment
+            # that already succeeded -- both callers run inside
+            # transaction.atomic(). Log it and move on.
+            logger.exception("Failed to send enrollment confirmation email for enrollment %s", self.pk)
 
     @property
     def total_lessons(self):

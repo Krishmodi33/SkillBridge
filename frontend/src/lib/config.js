@@ -2,9 +2,16 @@
 // browser, since every call to it carries the admin's bearer token.
 export const API_URL = process.env.API_URL || "http://127.0.0.1:8000";
 
-// Cookie names shared between the login/logout route handlers and the proxy
-// (src/proxy.js) that gates /admin. All three are httpOnly: the browser
-// never reads them, only the Next.js server does.
+// The admin app -- a separate Next.js project/origin (see /admin at the repo
+// root), not a route in this one. An admin who signs in here gets sent
+// there; see sign-in/page.jsx.
+export const ADMIN_SITE_URL = process.env.ADMIN_SITE_URL || "http://localhost:3001";
+
+// Cookie names shared with the admin app's proxy/logout route. Cookies are
+// scoped by hostname, not by port, so as long as both apps run on
+// "localhost" (as they do in dev) a session started here is visible there
+// too, and vice versa. All three are httpOnly: the browser never reads
+// them, only each app's Next.js server does.
 export const COOKIES = {
   access: "sb_access",
   refresh: "sb_refresh",

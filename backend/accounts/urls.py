@@ -8,11 +8,13 @@ from .views import (
     MeView,
     RegisterView,
     ResetPasswordView,
+    SendSignupOtpView,
     TokenRefreshView,
     UserListView,
 )
 
 urlpatterns = [
+    path("send-otp/", SendSignupOtpView.as_view(), name="send-signup-otp"),
     path("register/", RegisterView.as_view(), name="register"),
     path("login/", LoginView.as_view(), name="login"),
     path("token/refresh/", TokenRefreshView.as_view(), name="token-refresh"),

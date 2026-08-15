@@ -2,10 +2,11 @@ import { getSession } from "./session";
 import { djangoJson } from "./djangoApi";
 
 /**
- * GET helper for public Server Components -- parallel to lib/adminApi.js's
- * adminGet, but never requires a session (catalog/instructor endpoints are
- * AllowAny). Still attaches the visitor's bearer token when they're signed
- * in, since some responses change shape for an authenticated caller (e.g.
+ * GET helper for public Server Components -- parallel to the admin app's
+ * lib/adminApi.js's adminGet, but never requires a session (catalog/
+ * instructor endpoints are AllowAny). Still attaches the visitor's bearer
+ * token when they're signed in, since some responses change shape for an
+ * authenticated caller (e.g.
  * CourseDetailSerializer.is_enrolled).
  */
 export async function publicGet(path) {

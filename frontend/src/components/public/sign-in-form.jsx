@@ -10,7 +10,7 @@ import { Label } from "@/components/ui/label";
 import AuthCard from "./auth-card";
 import PasswordInput from "./password-input";
 
-export default function SignInForm({ nextPath }) {
+export default function SignInForm({ nextPath, adminUrl }) {
   const router = useRouter();
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
@@ -34,8 +34,19 @@ export default function SignInForm({ nextPath }) {
         return;
       }
 
-      const fallback = data.user.isAdmin ? "/admin" : "/";
-      router.push(nextPath || fallback);
+      const fallback = data.user.isAdmin ? adminUrl : "/";
+      const target = nextPath || fallback;
+
+      // The admin app lives on its own origin (a separate Next.js project,
+      // not a route here) -- next/navigation's router only knows how to
+      // transition within *this* app, so an absolute URL (the admin
+      // fallback, or a "next" param the admin app's proxy sent us) needs a
+      // real navigation instead.
+      if (/^https?:\/\//.test(target)) {
+        window.location.href = target;
+        return;
+      }
+      router.push(target);
       router.refresh();
     } catch {
       setError("Something went wrong. Please try again.");

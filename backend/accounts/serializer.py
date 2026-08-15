@@ -3,12 +3,26 @@ from django.contrib.auth.tokens import PasswordResetTokenGenerator
 from django.utils.encoding import DjangoUnicodeDecodeError, smart_str
 from django.utils.http import urlsafe_base64_decode
 from rest_framework import serializers
-from .models import User
+from .models import EmailOTP, User
+
+
+class SendSignupOtpSerializer(serializers.Serializer):
+    email = serializers.EmailField()
+
+    def validate_email(self, value):
+        value = value.lower()
+        if User.objects.filter(email__iexact=value).exists():
+            raise serializers.ValidationError("An account with this email already exists.")
+        return value
 
 
 class RegisterSerializer(serializers.ModelSerializer):
     password = serializers.CharField(write_only=True)
     password2 = serializers.CharField(write_only=True)
+    # Not a model field -- verified against the EmailOTP row issued by
+    # SendSignupOtpView, then consumed (not saved) once the account is
+    # actually created. See views.SendSignupOtpView.
+    otp = serializers.CharField(write_only=True, min_length=EmailOTP.CODE_LENGTH, max_length=EmailOTP.CODE_LENGTH)
 
     class Meta:
         model = User
@@ -22,6 +36,7 @@ class RegisterSerializer(serializers.ModelSerializer):
             "password",
             "password2",
             "gender",
+            "otp",
         ]
         extra_kwargs = {
             "password": {"write_only": True},
@@ -35,6 +50,27 @@ class RegisterSerializer(serializers.ModelSerializer):
         if password != password2:
             raise serializers.ValidationError({"password": "Passwords do not match."})
 
+        email = attrs.get("email", "").lower()
+        if User.objects.filter(email__iexact=email).exists():
+            raise serializers.ValidationError({"email": "An account with this email already exists."})
+
+        raw_otp = attrs.pop("otp", "")
+        otp = (
+            EmailOTP.objects.filter(email=email, purpose=EmailOTP.Purpose.SIGNUP, is_used=False)
+            .order_by("-created_at")
+            .first()
+        )
+        if not otp or otp.is_expired() or otp.is_locked():
+            raise serializers.ValidationError(
+                {"otp": "That code has expired or wasn't found. Request a new one."}
+            )
+        if not otp.check_code(raw_otp):
+            raise serializers.ValidationError({"otp": "That code is incorrect."})
+
+        # Kept off attrs (not a User field) but stashed on the serializer
+        # instance so create() can mark it used only after the account
+        # actually saves -- a failed save should leave the code usable.
+        self._otp = otp
         return attrs
 
     def create(self, validated_data):
@@ -42,6 +78,7 @@ class RegisterSerializer(serializers.ModelSerializer):
         user = User(**validated_data)
         user.set_password(password)
         user.save()
+        self._otp.consume()
         return user
 
 

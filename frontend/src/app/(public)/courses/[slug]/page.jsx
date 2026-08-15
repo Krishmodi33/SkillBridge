@@ -1,8 +1,8 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
-import { Check } from "lucide-react";
+import { Check, UserRound } from "lucide-react";
 import CourseCurriculum from "@/components/public/course-curriculum";
 import CoursePreviewPlayer from "@/components/public/course-preview-player";
 import EnrollButton from "@/components/public/enroll-button";
@@ -12,11 +12,6 @@ import { cn } from "@/lib/utils";
 import { getSessionUser, publicGet } from "@/lib/publicApi";
 
 const LEVEL_LABEL = { BEGINNER: "Beginner", INTERMEDIATE: "Intermediate", ADVANCED: "Advanced" };
-
-function initials(name) {
-  if (!name) return "?";
-  return name.slice(0, 2).toUpperCase();
-}
 
 async function loadCourse(slug) {
   try {
@@ -143,23 +138,46 @@ export default async function CourseDetailPage({ params }) {
             </section>
           )}
 
-          <section className="mt-10 rounded-xl border border-border bg-card p-5">
-            <h2 className="eyebrow text-muted-foreground">Instructor</h2>
-            <div className="mt-3 flex items-start gap-3">
-              <Avatar size="lg">
-                <AvatarImage src={course.instructor.avatar || undefined} />
-                <AvatarFallback>{initials(course.instructor.full_name)}</AvatarFallback>
-              </Avatar>
-              <div className="min-w-0">
-                <Link
-                  href={`/instructors/${course.instructor.slug}`}
-                  className="text-sm font-semibold text-foreground hover:underline"
-                >
-                  {course.instructor.full_name}
-                </Link>
-                <p className="text-sm text-muted-foreground">{course.instructor.headline}</p>
-                {bio && <p className="mt-2 line-clamp-2 text-sm text-muted-foreground">{bio}</p>}
-              </div>
+          <section className="mt-10 flex gap-4 rounded-2xl border-2 border-foreground/90 bg-card p-5">
+            <div
+              className={cn(
+                "relative size-24 shrink-0 overflow-hidden rounded-xl sm:size-28",
+                categoryColour(course.instructor.slug).soft
+              )}
+            >
+              {course.instructor.avatar ? (
+                <Image
+                  src={course.instructor.avatar}
+                  alt=""
+                  fill
+                  className="object-cover"
+                  sizes="112px"
+                />
+              ) : (
+                <UserRound
+                  className={cn(
+                    "absolute inset-0 m-auto size-10 opacity-40",
+                    categoryColour(course.instructor.slug).text
+                  )}
+                />
+              )}
+            </div>
+            <div className="min-w-0">
+              <p className="eyebrow text-muted-foreground">Instructor</p>
+              <Link
+                href={`/instructors/${course.instructor.slug}`}
+                className="display mt-1 block text-base font-semibold text-foreground hover:underline"
+              >
+                {course.instructor.full_name}
+              </Link>
+              <p className="text-sm text-muted-foreground">{course.instructor.headline}</p>
+              {bio && <p className="mt-2 line-clamp-2 text-sm text-muted-foreground">{bio}</p>}
+              <Link
+                href={`/instructors/${course.instructor.slug}`}
+                className="mt-2 inline-block text-xs font-medium text-foreground underline decoration-2 underline-offset-4 hover:opacity-70"
+              >
+                View profile
+              </Link>
             </div>
           </section>
         </div>

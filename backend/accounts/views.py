@@ -14,7 +14,7 @@ from rest_framework_simplejwt.tokens import RefreshToken
 from common.pagination import StandardPagination
 from common.permissions import IsAdminRole
 
-from .models import User
+from .models import EmailOTP, User
 from .serializer import (
     AdminUserSerializer,
     ContactMessageSerializer,
@@ -22,6 +22,7 @@ from .serializer import (
     LoginSerializer,
     RegisterSerializer,
     ResetPasswordSerializer,
+    SendSignupOtpSerializer,
 )
 
 
@@ -29,6 +30,49 @@ def _avatar_url(request, user):
     if not user.avatar:
         return None
     return request.build_absolute_uri(user.avatar.url)
+
+
+class SendSignupOtpView(APIView):
+    """POST /api/accounts/send-otp/ {email}
+
+    Emails a 6-digit code for RegisterSerializer to check. Rejects emails
+    that already have an account (see SendSignupOtpSerializer) and
+    rate-limits resends per address rather than per caller, since the
+    caller is anonymous.
+    """
+
+    permission_classes = [AllowAny]
+
+    def post(self, request):
+        serializer = SendSignupOtpSerializer(data=request.data)
+        serializer.is_valid(raise_exception=True)
+        email = serializer.validated_data["email"]
+
+        cooldown = EmailOTP.cooldown_remaining_seconds(email)
+        if cooldown:
+            return Response(
+                {"error": f"Please wait {cooldown}s before requesting another code."},
+                status=status.HTTP_429_TOO_MANY_REQUESTS,
+            )
+
+        _otp, code = EmailOTP.issue(email)
+
+        send_mail(
+            subject="Your SkillBridge verification code",
+            message=(
+                f"Your verification code is: {code}\n\n"
+                f"It expires in {EmailOTP.TTL_MINUTES} minutes. If you didn't request this, "
+                "you can safely ignore this email."
+            ),
+            from_email=settings.DEFAULT_FROM_EMAIL,
+            recipient_list=[email],
+            fail_silently=False,
+        )
+
+        return Response(
+            {"message": "Verification code sent.", "expires_in_minutes": EmailOTP.TTL_MINUTES},
+            status=status.HTTP_200_OK,
+        )
 
 
 class RegisterView(CreateAPIView):
