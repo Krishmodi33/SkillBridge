@@ -15,7 +15,7 @@ export default function CourseCard({ course }) {
   return (
     <Link
       href={`/courses/${course.slug}`}
-      className="group relative flex flex-col overflow-hidden rounded-2xl border-2 border-foreground/90 bg-card transition-all duration-200 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-ring/50 active:scale-[0.99]"
+      className="group relative flex h-full flex-col overflow-hidden rounded-2xl border-2 border-foreground/90 bg-card transition-all duration-200 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-3 focus-visible:ring-ring/50 active:scale-[0.99]"
     >
       <div className="relative aspect-video w-full overflow-hidden bg-muted">
         {course.thumbnail ? (

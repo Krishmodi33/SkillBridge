@@ -1,4 +1,5 @@
 import { Compass, GraduationCap, Wallet } from "lucide-react";
+import Reveal from "@/components/public/reveal";
 
 const STEPS = [
   {
@@ -32,22 +33,24 @@ export default function HowItWorks() {
 
         <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
           {STEPS.map(({ icon: Icon, step, title, body }, i) => (
-            <div key={step} className="relative rounded-2xl border-2 border-foreground/90 bg-card p-6">
-              <div className="flex items-center justify-between">
-                <div className="flex size-10 items-center justify-center rounded-xl bg-primary text-primary-foreground">
-                  <Icon className="size-5" />
+            <Reveal key={step} delay={i * 120} className="relative">
+              <div className="rounded-2xl border-2 border-foreground/90 bg-card p-6">
+                <div className="flex items-center justify-between">
+                  <div className="flex size-10 items-center justify-center rounded-xl bg-primary text-primary-foreground">
+                    <Icon className="size-5" />
+                  </div>
+                  <span className="tabular text-3xl font-bold text-foreground/10">{step}</span>
                 </div>
-                <span className="tabular text-3xl font-bold text-foreground/10">{step}</span>
+                <h3 className="display mt-4 text-base font-semibold text-foreground">{title}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{body}</p>
               </div>
-              <h3 className="display mt-4 text-base font-semibold text-foreground">{title}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{body}</p>
               {i < STEPS.length - 1 && (
                 <span
                   className="absolute top-1/2 -right-4 hidden h-px w-4 -translate-y-1/2 bg-border md:block"
                   aria-hidden
                 />
               )}
-            </div>
+            </Reveal>
           ))}
         </div>
       </div>

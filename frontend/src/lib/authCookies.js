@@ -1,4 +1,4 @@
-import { COOKIES } from "./config";
+import { ADMIN_COOKIES, COOKIES } from "./config";
 
 const baseCookie = {
   httpOnly: true,
@@ -22,5 +22,21 @@ export function setAuthCookies(response, { access, refresh, isAdmin }) {
     ...baseCookie,
     maxAge: 60 * 60 * 24 * 7,
   });
+
+  // Bootstrap the admin app's session too -- see ADMIN_COOKIES in
+  // lib/config.js for why this works across the two apps' different ports.
+  // Without this, a superuser would sign in here, get redirected to
+  // localhost:3001 by components/public/sign-in-form.jsx, and immediately
+  // get bounced right back by the admin app's proxy.js for having no
+  // sb_admin_* cookies.
+  if (isAdmin) {
+    response.cookies.set(ADMIN_COOKIES.access, access, { ...baseCookie, maxAge: 60 * 60 * 8 });
+    response.cookies.set(ADMIN_COOKIES.refresh, refresh, {
+      ...baseCookie,
+      maxAge: 60 * 60 * 24 * 7,
+    });
+    response.cookies.set(ADMIN_COOKIES.role, "admin", { ...baseCookie, maxAge: 60 * 60 * 24 * 7 });
+  }
+
   return response;
 }

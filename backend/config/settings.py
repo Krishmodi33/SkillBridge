@@ -50,6 +50,7 @@ INSTALLED_APPS = [
     'catalog',
     'coursecontent',
     'enrollments',
+    'feedback',
     'instructors',
     'payments',
     "rest_framework",

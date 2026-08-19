@@ -1,23 +1,46 @@
-// Base URL of the Django backend. Server-only -- never bundled for the
-// browser, since every call to it carries the admin's bearer token.
-export const API_URL = process.env.API_URL || "http://127.0.0.1:8000";
+// Django backend
+export const API_URL =
+  process.env.API_URL || "http://127.0.0.1:8000";
 
-// The admin app -- a separate Next.js project/origin (see /admin at the repo
-// root), not a route in this one. An admin who signs in here gets sent
-// there; see sign-in/page.jsx.
-export const ADMIN_SITE_URL = process.env.ADMIN_SITE_URL || "http://localhost:3001";
+// Public SkillBridge application.
+// Used only for redirects when an unauthenticated or
+// non-admin visitor needs to return to the public site.
+export const PUBLIC_SITE_URL =
+  process.env.PUBLIC_SITE_URL || "http://localhost:3000";
 
-// Cookie names shared with the admin app's proxy/logout route. Cookies are
-// scoped by hostname, not by port, so as long as both apps run on
-// "localhost" (as they do in dev) a session started here is visible there
-// too, and vice versa. All three are httpOnly: the browser never reads
-// them, only each app's Next.js server does.
+// Admin SkillBridge application.
+export const ADMIN_SITE_URL =
+  process.env.ADMIN_SITE_URL || "http://localhost:3001";
+
+// This app's session cookies.
+//
+// IMPORTANT:
+// localhost:3000 (this app) and localhost:3001 (admin) share cookies
+// because cookies are scoped by hostname, not port.
+//
+// Therefore this app MUST use different cookie names from the admin app,
+// or a plain signed-in visitor's session would collide with an admin's
+// (and vice versa).
+//
+// Public app (this one):    Admin app:
+//   sb_access                  sb_admin_access
+//   sb_refresh                  sb_admin_refresh
+//   sb_role                     sb_admin_role
 export const COOKIES = {
   access: "sb_access",
   refresh: "sb_refresh",
-  // "admin" | "user" -- derived from is_superuser at login time. See the
-  // note in backend/accounts/views.py: there is no `role` field on the User
-  // model yet, so this is the same is_superuser check every DRF permission
-  // class in this project already uses.
   role: "sb_role",
+};
+
+// The admin app's own cookie names (see admin/src/lib/config.js), exported
+// here too so this app's login/register routes can bootstrap an admin
+// session in the same response -- see lib/authCookies.js. This works
+// *because* cookies aren't scoped by port: a Set-Cookie from this app
+// (localhost:3000) is already present by the time the browser is sent to
+// the admin app (localhost:3001), so a superuser lands there signed in
+// without a second login.
+export const ADMIN_COOKIES = {
+  access: "sb_admin_access",
+  refresh: "sb_admin_refresh",
+  role: "sb_admin_role",
 };

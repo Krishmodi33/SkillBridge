@@ -1,5 +1,6 @@
 import Link from "next/link";
 import InstructorCard from "@/components/public/instructor-card";
+import Reveal from "@/components/public/reveal";
 
 export default function InstructorSpotlight({ instructors }) {
   if (instructors.length === 0) return null;
@@ -22,9 +23,11 @@ export default function InstructorSpotlight({ instructors }) {
           </Link>
         </div>
 
-        <div className="animate-in fade-in slide-in-from-bottom-2 mt-8 grid grid-cols-1 gap-4 duration-700 sm:grid-cols-2 lg:grid-cols-4">
-          {instructors.map((instructor) => (
-            <InstructorCard key={instructor.slug} instructor={instructor} />
+        <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {instructors.map((instructor, i) => (
+            <Reveal key={instructor.slug} delay={i * 90} className="h-full">
+              <InstructorCard instructor={instructor} />
+            </Reveal>
           ))}
         </div>
 

@@ -27,6 +27,7 @@ urlpatterns = [
     path('api/coursecontent/', include('coursecontent.urls')),
     path('api/enrollments/', include('enrollments.urls')),
     path('api/payments/', include('payments.urls')),
+    path('api/feedback/', include('feedback.urls')),
 ]
 
 # MEDIA_URL/MEDIA_ROOT alone don't serve anything -- Django needs this

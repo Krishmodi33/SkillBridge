@@ -46,8 +46,8 @@ export default function ContactForm({ user }) {
 
   if (sent) {
     return (
-      <div className="mt-8 rounded-xl border border-border bg-card p-8 text-center">
-        <CheckCircle2 className="mx-auto size-8 text-foreground" />
+      <div className="py-6 text-center">
+        <CheckCircle2 className="mx-auto size-8 text-primary" />
         <h2 className="display mt-4 text-xl font-semibold text-foreground">Message sent.</h2>
         <p className="mt-2 text-sm text-muted-foreground">
           Thanks, {(user.first_name || user.username).split(" ")[0]} — we&apos;ll get back to you at {user.email}.
@@ -67,7 +67,7 @@ export default function ContactForm({ user }) {
   }
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="mt-8 flex flex-col gap-4">
+    <form onSubmit={handleSubmit} noValidate className="flex flex-col gap-4">
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <div className="flex flex-col gap-1.5">
           <Label>Name</Label>
@@ -78,9 +78,6 @@ export default function ContactForm({ user }) {
           <Input value={user.email} disabled />
         </div>
       </div>
-      <p className="text-xs text-muted-foreground">
-        Sent as you, {user.username} — replies go to {user.email}.
-      </p>
 
       <div className="flex flex-col gap-1.5">
         <Label htmlFor="subject">Subject</Label>

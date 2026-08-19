@@ -7,8 +7,9 @@ import { API_URL, COOKIES, PUBLIC_SITE_URL } from "@/lib/config";
 //
 // This whole app is the admin area -- unlike the public site's proxy.js
 // (which only gates /admin/:path*), every page route here requires an
-// authenticated admin, and there's no local sign-in page to fall back to:
-// an unauthenticated or non-admin visitor is bounced to the public site.
+// authenticated admin. An unauthenticated visitor is sent to this app's own
+// /sign-in (see app/sign-in/page.js); a visitor who *is* signed in but not
+// an admin has nothing to do here and is bounced to the public site instead.
 
 const cookieOptions = {
   httpOnly: true,
@@ -69,7 +70,11 @@ export async function proxy(request) {
     refreshedAccess ?? (isExpiredOrMissing(access) ? null : access);
 
   if (!effectiveAccess) {
-    const loginUrl = new URL("/sign-in", PUBLIC_SITE_URL);
+    // This app's own sign-in page (see app/sign-in/page.js), not the public
+    // site's -- an admin session lives in the sb_admin_* cookies this app
+    // sets itself via app/api/auth/login/route.js, so there's no reason to
+    // send the visitor away to localhost:3000 just to come back.
+    const loginUrl = new URL("/sign-in", request.url);
     loginUrl.searchParams.set("next", request.url);
     const res = NextResponse.redirect(loginUrl);
     res.cookies.delete(COOKIES.access);
@@ -104,7 +109,8 @@ export async function proxy(request) {
 
 export const config = {
   // Everything except this app's own API routes (they do their own session
-  // check and must return JSON/redirect-free responses, not a 3xx to the
-  // public site) and Next's internals.
-  matcher: ["/((?!api|_next|favicon.ico).*)"],
+  // check and must return JSON/redirect-free responses, not a 3xx), the
+  // sign-in page itself (must be reachable *without* a session -- it's what
+  // this proxy redirects to), and Next's internals.
+  matcher: ["/((?!api|sign-in|_next|favicon.ico).*)"],
 };

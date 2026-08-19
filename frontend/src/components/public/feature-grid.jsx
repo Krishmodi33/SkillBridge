@@ -1,4 +1,5 @@
 import { BadgeIndianRupee, Layers, PlayCircle, Repeat2, ShieldCheck, Users } from "lucide-react";
+import Reveal from "@/components/public/reveal";
 
 // Static value-prop grid for the home page -- every claim here is backed by
 // how the product actually works (see about/page.jsx), not marketing filler.
@@ -44,18 +45,17 @@ export default function FeatureGrid() {
           Built around actually finishing a course.
         </h2>
 
-        <div className="animate-in fade-in slide-in-from-bottom-2 mt-8 grid grid-cols-1 gap-4 duration-700 sm:grid-cols-2 lg:grid-cols-3">
-          {FEATURES.map(({ icon: Icon, title, body }) => (
-            <div
-              key={title}
-              className="group rounded-2xl border-2 border-foreground/90 bg-card p-6 transition-all duration-200 hover:-translate-y-1"
-            >
-              <div className="flex size-10 items-center justify-center rounded-xl bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-105">
-                <Icon className="size-5" />
+        <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {FEATURES.map(({ icon: Icon, title, body }, i) => (
+            <Reveal key={title} delay={i * 90}>
+              <div className="group h-full rounded-2xl border-2 border-foreground/90 bg-card p-6 transition-all duration-200 hover:-translate-y-1">
+                <div className="flex size-10 items-center justify-center rounded-xl bg-accent text-accent-foreground transition-transform duration-300 group-hover:scale-105">
+                  <Icon className="size-5" />
+                </div>
+                <h3 className="display mt-4 text-base font-semibold text-foreground">{title}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{body}</p>
               </div>
-              <h3 className="display mt-4 text-base font-semibold text-foreground">{title}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{body}</p>
-            </div>
+            </Reveal>
           ))}
         </div>
       </div>

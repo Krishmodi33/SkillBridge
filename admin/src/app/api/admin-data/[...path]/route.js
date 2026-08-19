@@ -8,7 +8,8 @@ import { API_URL } from "@/lib/config";
  * The admin area's Server Components already talk to Django directly (see
  * lib/adminApi.js) for reads, but Client Components (forms, delete buttons)
  * can't attach the httpOnly bearer token themselves. They call this same-
- * origin route instead -- the browser sends the sb_access/sb_role cookies
+ * origin route instead -- the browser sends the sb_admin_access/sb_admin_role
+ * cookies
  * automatically, this handler checks them and re-signs the request with the
  * Authorization header Django expects, forwarding to
  * `${API_URL}/api/<...path>/`.

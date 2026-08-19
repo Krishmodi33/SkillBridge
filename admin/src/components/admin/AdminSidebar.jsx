@@ -11,7 +11,6 @@ import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import { Sheet, SheetContent, SheetTitle } from "@/components/ui/sheet";
 import { Switch } from "@/components/ui/switch";
-import { PUBLIC_SITE_URL } from "@/lib/config";
 import { cn } from "@/lib/utils";
 import { navSections } from "./nav-config";
 
@@ -64,13 +63,14 @@ function AccountFooter({ user }) {
     setLoggingOut(true);
     try {
       // Same-origin route (see src/app/api/auth/logout/route.js) -- it clears
-      // the sb_* cookies, which are host-scoped (not port-scoped), so this
-      // also signs the visitor out of the public site.
+      // the admin-only sb_admin_* cookies, so it does not affect the public
+      // site's separate session on localhost:3000.
       await fetch("/api/auth/logout", { method: "POST" });
     } finally {
-      // A full navigation, not router.push -- there's no /sign-in route in
-      // this app, that page only exists on the public site.
-      window.location.href = `${PUBLIC_SITE_URL}/sign-in`;
+      // A full navigation, not router.push -- this app's proxy.js needs to
+      // see the cookies are actually gone, and there's nothing left to
+      // render here once they are.
+      window.location.href = "/sign-in";
     }
   }
 

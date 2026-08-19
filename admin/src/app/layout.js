@@ -2,8 +2,6 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Toaster } from "@/components/ui/sonner";
-import AdminShell from "@/components/admin/AdminShell";
-import { adminGet } from "@/lib/adminApi";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -21,16 +19,9 @@ export const metadata = {
   description: "SkillBridge admin dashboard.",
 };
 
-export default async function RootLayout({ children }) {
-  // src/proxy.js already guarantees an authenticated admin got this far;
-  // this call is just to get a display name/email for the sidebar footer.
-  let user = null;
-  try {
-    user = await adminGet("/api/accounts/me/");
-  } catch {
-    user = null;
-  }
-
+export default function RootLayout({ children }) {
+  // Shared by every route including /sign-in -- the AdminShell sidebar
+  // itself only wraps the protected pages, see app/(protected)/layout.js.
   return (
     <html
       lang="en"
@@ -40,7 +31,7 @@ export default async function RootLayout({ children }) {
       <body className="min-h-full flex flex-col">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
           <TooltipProvider delayDuration={200}>
-            <AdminShell user={user}>{children}</AdminShell>
+            {children}
             <Toaster position="bottom-right" />
           </TooltipProvider>
         </ThemeProvider>

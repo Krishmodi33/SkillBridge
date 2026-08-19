@@ -19,7 +19,7 @@ export default function InstructorCard({ instructor }) {
   return (
     <Link
       href={`/instructors/${instructor.slug}`}
-      className="group flex flex-col overflow-hidden rounded-2xl border-2 border-foreground/90 bg-card transition-all duration-200 hover:-translate-y-1 active:scale-[0.99]"
+      className="group flex h-full flex-col overflow-hidden rounded-2xl border-2 border-foreground/90 bg-card transition-all duration-200 hover:-translate-y-1 active:scale-[0.99]"
     >
       <div className={cn("relative aspect-square w-full overflow-hidden", colour.soft)}>
         {instructor.avatar ? (

@@ -115,6 +115,18 @@ export function sendContactMessage({ subject, message }) {
   });
 }
 
+/** Submits a star rating + comment from the Feedback page. Requires the
+ * visitor to be signed in -- see FeedbackListCreateView in
+ * backend/feedback/views.py, which always attributes it to request.user.
+ * New submissions start unpublished until an admin approves them, so this
+ * won't appear on the homepage's feedback section immediately. */
+export function sendFeedback({ rating, message }) {
+  return request("/api/feedback/", {
+    method: "POST",
+    body: { rating, message },
+  });
+}
+
 /** Updates the signed-in visitor's name/avatar. `updates` may include
  * first_name/last_name (strings) and/or avatar (a File). */
 export function updateProfile(updates) {
